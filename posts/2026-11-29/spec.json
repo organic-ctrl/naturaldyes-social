@@ -1,0 +1,14 @@
+{"slides": [
+ {"type": "education", "kicker": "CLIMATE, SIMPLY", "line1": "Our", "accent": "Carbon Footprint", "line2": "In Simple Words",
+  "quote": "What a life-cycle assessment found about our dye.", "dots": ["#4f7a3a", "#3c58ac", "#fac439", "#be775a"], "swipe": "Swipe for the simple version"},
+ {"type": "point", "num": "01", "title": "What an LCA measures", "body": "A life-cycle assessment adds up a product's impact, from raw material to finished dye.",
+  "color": "#4f7a3a", "image": {"scene": "powder", "color": "#abb45b", "seed": 291}},
+ {"type": "stats", "kicker": "WHAT OUR LCA FOUND", "stats": [
+   {"big": "40%", "label": "lower carbon footprint", "sub": "our headline result"},
+   {"big": "~50%", "label": "lower GHG impact", "sub": "2.08 kg CO2 eq., incl. biogenic carbon"},
+   {"big": "~35%", "label": "lower energy use", "sub": "58.52 MJ primary energy"}],
+  "color": "#2f6f86", "note": "Compared with the base case in our LCA"},
+ {"type": "statement", "big": "40% LOWER CARBON", "caption_bold": "WHY IT MATTERS", "caption": "- the same rich colour for your collection, with a smaller climate footprint.",
+  "image": {"scene": "fabric", "color": "#3c58ac", "seed": 292}},
+ {"type": "end", "line1": "Lighter on the planet.", "line2": "Made in Jaipur.", "cta": "DM us for samples"}
+]}
