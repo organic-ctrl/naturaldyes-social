@@ -1,0 +1,15 @@
+{"slides": [
+ {"type": "statement", "big": "COLOUR FROM MICROBES", "caption_bold": "OUR R&D", "caption": "- plant-based and bacteria-based colour, from Jaipur.",
+  "image": {"scene": "liquid", "color": "#6a3d9a", "seed": 301}},
+ {"type": "point", "num": "01", "title": "Tiny makers of colour", "body": "Some bacteria make pigments naturally: purples, reds and yellows, just as plants do.",
+  "color": "#6a3d9a", "image": {"scene": "powder", "color": "#8a4fad", "seed": 302}},
+ {"type": "labels", "title": "Pigments Microbes Make", "labels": ["Violacein · purple", "Prodigiosin · red", "Carotenoids · orange"],
+  "colors": ["#6a3d9a", "#c8323a", "#f0a030"]},
+ {"type": "point", "num": "02", "title": "Grown, not mined", "body": "Microbial colour is grown by fermentation, not made from petroleum.",
+  "color": "#2f6f86", "image": {"scene": "liquid", "color": "#c8323a", "seed": 303}},
+ {"type": "boxed", "lines": ["Plant-based", "and bacteria-based"], "small": ["Two paths to", "natural colour"],
+  "image": {"scene": "fabric", "color": "#3c58ac", "seed": 304}},
+ {"type": "point", "num": "03", "title": "Where we work on it", "body": "Our R&D facility at ECH, University of Rajasthan, Jaipur, alongside our plant-based range.",
+  "color": "#4f7a3a", "image": {"scene": "stack", "colors": ["#65b062", "#cead5b", "#3c58ac", "#ce697c"], "seed": 305}},
+ {"type": "end", "line1": "The future of colour", "line2": "can be grown.", "cta": "Comment SHADE for the shade card"}
+]}
