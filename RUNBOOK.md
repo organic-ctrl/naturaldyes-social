@@ -42,6 +42,13 @@ This section OVERRIDES the older format rules below wherever they clash.
 - **Tool:** `tools/heritage.py` (docstring has every field; examples in `tools/examples/heritage/`). Hand-block-print
   borders and fabrics (buti, keri/paisley, jaal, chakri, bel motifs), handmade-paper backgrounds, jharokha arch,
   madder-red seal, and Hindi in Devanagari next to the English. Write ONLY Hindi you are sure is correct; else leave it out.
+- **A UNIQUE PATTERN EVERY DAY (user, 2 Dec: "daily same pattern use krna mujhe accha nhi lgta ... daily unique pattern use kro").**
+  First step of every run: `python3 tools/patterns.py YYYY-MM-DD /tmp/pattern.jpg` and look at the preview. It generates
+  that day's motifs (A main, B second, C small filler; families rosette / booti / keri / lotus / geometric with random
+  petals, rings, centres), repeat layout, border style and paper colour, checks they were never used on any earlier
+  day, and logs them in `data/patterns_used.json` (commit that file). Put `"date": "YYYY-MM-DD"` at the top of EVERY
+  heritage spec (carousel, story, reel) so they all use the day's pattern; don't hard-code motif names. If the
+  preview looks broken or too close to yesterday's, run it again with `--reroll` (only before anything is posted). Also vary the wording, colours and slide order daily: nothing should look copy-pasted from yesterday.
 - **Carousel (every day):** `python3 tools/heritage.py carousel posts/YYYY-MM-DD/spec.json posts/YYYY-MM-DD`.
   Map column C's cover tag: series → `cover`, question → `ask`, education → `cover` with a kicker, statement → `quote`,
   boxed → `craft`. Middle slides: mix `fact`, `swatches`, `craft`, `steps`, `quote`; never two identical types in a row,

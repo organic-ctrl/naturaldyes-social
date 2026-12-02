@@ -1,0 +1,147 @@
+{
+ "2026-12-03": {
+  "coarse_a": "keri:rosetteFalse",
+  "combo": "keri:rosetteFalse/lotus:91teardropTrue/scatter/motifrow/cream",
+  "sig": "b0af9afd345f",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "keri",
+     "tip": [
+      0.736,
+      0.103
+     ],
+     "r": 0.247,
+     "fill": "rosette",
+     "pair": false,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 5,
+        "shape": "lens",
+        "r0": 0.144,
+        "r1": 0.46,
+        "w": 0.115,
+        "off": 0.5,
+        "hole": "inner"
+       }
+      ],
+      "centre": "star",
+      "dots": 0
+     }
+    },
+    "B": {
+     "family": "lotus",
+     "petals": 9,
+     "span": 136.8,
+     "layers": 1,
+     "shape": "teardrop",
+     "cup": true,
+     "dots": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "heart",
+       "r0": 0.221,
+       "r1": 0.46,
+       "w": 0.054,
+       "off": 0.5,
+       "hole": "none"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    }
+   },
+   "layout": "scatter",
+   "border": "motifrow",
+   "paper": "cream",
+   "scale": 0.97,
+   "density": 0.85
+  }
+ },
+ "2026-12-07": {
+  "coarse_a": "booti:1lensFalse:rosette:5spadenonestar",
+  "combo": "booti:1lensFalse:rosette:5spadenonestar/keri:dotsTrue/mirror/scallop/kraft",
+  "sig": "3ec37b60b54a",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "booti",
+     "pairs": 1,
+     "leaf": "lens",
+     "angle": 55.6,
+     "sway": 0.062,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 5,
+        "shape": "spade",
+        "r0": 0.223,
+        "r1": 0.46,
+        "w": 0.085,
+        "off": 0.5,
+        "hole": "none"
+       }
+      ],
+      "centre": "star",
+      "dots": 0
+     },
+     "buds": false
+    },
+    "B": {
+     "family": "keri",
+     "tip": [
+      0.698,
+      0.043
+     ],
+     "r": 0.246,
+     "fill": "dots",
+     "pair": true,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "round",
+        "r0": 0.147,
+        "r1": 0.46,
+        "w": 0.096,
+        "off": 0.0,
+        "hole": "inner"
+       }
+      ],
+      "centre": "star",
+      "dots": 0
+     }
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "spade",
+       "r0": 0.177,
+       "r1": 0.46,
+       "w": 0.101,
+       "off": 0.0,
+       "hole": "none"
+      }
+     ],
+     "centre": "dot",
+     "dots": 0
+    }
+   },
+   "layout": "mirror",
+   "border": "scallop",
+   "paper": "kraft",
+   "scale": 0.81,
+   "density": 1.19
+  }
+ }
+}

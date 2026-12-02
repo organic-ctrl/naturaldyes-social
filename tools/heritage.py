@@ -9,7 +9,11 @@ jharokha arch, a madder-red seal, and Hindi names in Devanagari next to the Engl
   python3 tools/heritage.py story    SPEC.json OUT.jpg    -> 1080x1920
   python3 tools/heritage.py reel     SPEC.json OUT.mp4    -> block-print stamping reel, 1080x1920, ~11-14 s
 
-Common fields: "color" = main ink/dye hex, "motif" = buti | keri | jaal | chakri | bel, "seed" = int.
+Common fields: "color" = main ink/dye hex, "seed" = int, "motif" = "A" | "B" | "C" (default: the day's generated motifs).
+PATTERN OF THE DAY: put "date": "YYYY-MM-DD" at the top of every spec (carousel, story, reel). tools/patterns.py then
+generates a NEW motif set, repeat layout (halfdrop/grid/diagonal/alternate/stripes/scatter/ogee/mirror), border style
+(motifrow/mothda/scallop/dots/kangura) and paper colour for that date, never used on any earlier day, and logs it in
+data/patterns_used.json. Don't hard-code motif names; the old fixed ones (buti, keri, jaal, chakri, bel) are fallbacks.
 Hindi text: write real, correct Hindi in Devanagari (e.g. "हल्दी", "मजीठ", "नील", "लाख", "गेंदा", "अनार का छिलका").
 Never put a Hindi word you are not sure of; leave "hindi" out instead.
 
@@ -35,7 +39,7 @@ REEL  (style "blockprint"): a wooden block stamps motifs one by one across a clo
       with a tiny label per colour; then a calm end card. Music: generated tanpura drone + pentatonic plucks + a soft
       thud on every stamp (original, no licensing).
   {"ground": "#4a3222", "text_hindi": "गेंदे से रंग", "text": "MARIGOLD TO YELLOW",
-   "rows": [{"name": "Sun Yellow · marigold", "color": "#e8ec1f", "motif": "buti"}, ...] (3-5),
+   "rows": [{"name": "Sun Yellow · marigold", "color": "#e8ec1f"}, ...] (3-5; "motif" optional, default the day's A/B),
    "cols": 4, "seed": 3, "end": {"line1", "line2", "cta"}}
 """
 import json, math, os, subprocess, sys, wave
@@ -89,7 +93,8 @@ def noise(rng, w, h, scale):
 
 
 # ------------------------------------------------------------------ textures
-def paper(w, h, seed, base=PAPER):
+def paper(w, h, seed, base=None):
+    base = base or PAPER
     rng = np.random.default_rng(seed)
     a = np.ones((h, w, 3)) * np.array(base, float)
     a += (noise(rng, w, h, 120)[..., None] - 0.5) * 18
@@ -222,10 +227,38 @@ def m_bel(S):
 
 MOTIFS = {"buti": m_buti, "keri": m_keri, "jaal": m_jaal, "chakri": m_chakri, "bel": m_bel}
 
+# ------------------------------------------------------------------ pattern of the day (tools/patterns.py)
+import patterns  # noqa: E402
 
-def stamp(canvas, motif, S, x, y, color, rng, ang=0.0, alpha=0.92):
+THEME = None          # set_theme(): {"motifs": {"A","B","C"}, "layout", "border", "paper", "scale", "density"}
+_mask_cache = {}
+
+
+def set_theme(th):
+    global THEME, PAPER
+    THEME = th
+    _mask_cache.clear()
+    if th:
+        PAPER = patterns.PAPERS.get(th.get("paper"), PAPER)
+
+
+def motif_mask(motif, S):
+    """"A"/"B"/"C" = the day's generated motifs (main / second / small filler); a name = a classic fixed motif."""
+    key = (motif, S)
+    if key not in _mask_cache:
+        if THEME and motif in THEME["motifs"]:
+            _mask_cache[key] = patterns.make_mask(THEME["motifs"][motif], S)
+        else:
+            _mask_cache[key] = MOTIFS.get(motif, m_buti)(S)
+    return _mask_cache[key]
+
+
+def stamp(canvas, motif, S, x, y, color, rng, ang=0.0, alpha=0.92, flip=False):
     """Hand-block impression: uneven ink, small gaps, slight blur at the edges."""
-    m = MOTIFS[motif](S)
+    S = int(S)
+    m = motif_mask(motif, S)
+    if flip:
+        m = m.transpose(Image.FLIP_TOP_BOTTOM)
     if ang:
         m = m.rotate(math.degrees(ang), resample=Image.BICUBIC)
     a = np.asarray(m, float) / 255
@@ -238,36 +271,160 @@ def stamp(canvas, motif, S, x, y, color, rng, ang=0.0, alpha=0.92):
     canvas.alpha_composite(lay, (int(x - S / 2), int(y - S / 2)))
 
 
-def printed(w, h, ground, ink, motif, seed, S=130, style="bagru", density=1.0):
-    """Block-printed fabric: half-drop repeat, jittered like hand printing. style dabu = pale resist motifs."""
+def printed(w, h, ground, ink, motif, seed, S=130, style="bagru", density=1.0, layout=None):
+    """Block-printed fabric in the day's repeat layout, jittered like hand printing. style dabu = pale resist motifs."""
     rng = np.random.default_rng(seed)
     base = cloth(w, h, ground, seed).convert("RGBA")
     col = mix(rgb(ground), (246, 238, 222), 0.72) if style == "dabu" else rgb(ink)
+    col2 = mix(col, rgb(ground), 0.35)
+    lay = layout or (THEME or {}).get("layout", "halfdrop")
+    if THEME:
+        S = int(S * THEME.get("scale", 1))
+        density *= THEME.get("density", 1)
+    filler = "C" if THEME else "chakri"
     step = int(S * 1.25 / density)
+    J = lambda: rng.normal(0, 3)  # noqa: E731
+    R = lambda: rng.normal(0, 0.03)  # noqa: E731
+    if lay == "ogee":
+        d = ImageDraw.Draw(base)
+        for x0 in range(-step, w + step, step):
+            for sgn in (-1, 1):
+                pts = [(x0 + sgn * step / 2 * math.sin(math.pi * yy / step), yy) for yy in range(-step, h + step, 6)]
+                d.line(pts, fill=(*col, 200), width=max(2, S // 28))
+        for j, y in enumerate(range(-step // 2, h + step, step)):
+            for x in range(-step // 2, w + step, step):
+                stamp(base, motif, int(S * 0.62), x + J(), y + step / 2 + J(), col, rng, R())
+        return base
+    if lay == "scatter":
+        n = int(w * h / (step * step) * 1.7)
+        pts = []
+        for _ in range(n * 30):
+            if len(pts) >= n:
+                break
+            x, y = rng.uniform(-S / 3, w + S / 3), rng.uniform(-S / 3, h + S / 3)
+            if all((x - a) ** 2 + (y - b) ** 2 > (step * 0.62) ** 2 for a, b in pts):
+                pts.append((x, y))
+        for x, y in pts:
+            stamp(base, motif, int(S * rng.uniform(0.75, 1.0)), x, y, col, rng, rng.uniform(-0.6, 0.6))
+        return base
+    if lay == "stripes":
+        band = int(S * 0.42)
+        y = -step // 3
+        j = 0
+        d = ImageDraw.Draw(base)
+        while y < h + step:
+            for x in range(-step // 2 + (step // 2 if j % 2 else 0), w + step, step):
+                stamp(base, motif, S, x + J(), y + J(), col, rng, R())
+            yb = y + step / 2 + band / 2 - 4
+            d.line([(0, yb - band / 2), (w, yb - band / 2)], fill=(*col2, 220), width=2)
+            d.line([(0, yb + band / 2), (w, yb + band / 2)], fill=(*col2, 220), width=2)
+            for x in range(0, w + band, int(band * 1.15)):
+                stamp(base, filler, int(band * 0.8), x + J(), yb, col2, rng)
+            y += step + band
+            j += 1
+        return base
     for j, y in enumerate(range(-step // 2, h + step, step)):
-        for x in range(-step // 2 + (step // 2 if j % 2 else 0), w + step, step):
-            stamp(base, motif, S, x + rng.normal(0, 3), y + rng.normal(0, 3), col, rng, rng.normal(0, 0.03))
+        for i, x in enumerate(range(-step // 2, w + step, step)):
+            if lay == "halfdrop" or lay == "alternate" or lay == "mirror":
+                xx = x + (step // 2 if j % 2 else 0)
+            elif lay == "diagonal":
+                xx = x + (j * step // 3) % step
+            else:  # grid
+                xx = x
+            if lay == "alternate" and (i + j) % 2:
+                stamp(base, filler, int(S * 0.55), xx + J(), y + J(), col2, rng, R())
+            else:
+                stamp(base, motif, S, xx + J(), y + J(), col, rng, R(), flip=(lay == "mirror" and j % 2 == 1))
     return base
 
 
-def border(canvas, motif, color, seed, S=64, inset=26, color2=None):
+def border(canvas, motif, color, seed, S=64, inset=26, color2=None, style=None):
+    """Frame in the day's border style. Always fills the band inset .. inset+S+14 (layouts rely on that)."""
     rng = np.random.default_rng(seed)
     w, h = canvas.size
     d = ImageDraw.Draw(canvas)
     c = rgb(color)
-    for off, wd in [(inset, 3), (inset + S + 14, 2)]:
+    c2 = rgb(color2) if color2 else c
+    st = style or (THEME or {}).get("border", "motifrow")
+    if THEME and motif in MOTIFS:
+        motif = "C"
+    o1, o2 = inset, inset + S + 14
+    for off, wd in [(o1, 3), (o2, 2)]:
         d.rectangle([off, off, w - off, h - off], outline=(*c, 230), width=wd)
     mid = inset + 7 + S / 2
-    n = max(4, int((w - 2 * mid) / (S * 1.05)))
-    for k in range(n + 1):
-        x = mid + k * (w - 2 * mid) / n
-        for y in (mid, h - mid):
-            stamp(canvas, motif, S, x, y, c if k % 2 == 0 or not color2 else rgb(color2), rng)
-    n = max(4, int((h - 2 * mid) / (S * 1.05)))
-    for k in range(1, n):
-        y = mid + k * (h - 2 * mid) / n
-        for x in (mid, w - mid):
-            stamp(canvas, motif, S, x, y, c if k % 2 == 0 or not color2 else rgb(color2), rng)
+    if st == "motifrow":
+        n = max(4, int((w - 2 * mid) / (S * 1.05)))
+        for k in range(n + 1):
+            x = mid + k * (w - 2 * mid) / n
+            for y in (mid, h - mid):
+                stamp(canvas, motif, S, x, y, c if k % 2 == 0 else c2, rng)
+        n = max(4, int((h - 2 * mid) / (S * 1.05)))
+        for k in range(1, n):
+            y = mid + k * (h - 2 * mid) / n
+            for x in (mid, w - mid):
+                stamp(canvas, motif, S, x, y, c if k % 2 == 0 else c2, rng)
+        return
+    lay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    a0, a1 = o1 + 8, o2 - 8          # band
+    bw = a1 - a0
+
+    def edges(fn, step):
+        for x in np.arange(a0, w - a0 - step + 1, step):            # top / bottom
+            fn(x, a0, step, "h", 1)
+            fn(x, h - a1, step, "h", -1)
+        for y in np.arange(a1, h - a1 - step + 1, step):            # left / right
+            fn(a0, y, step, "v", 1)
+            fn(w - a1, y, step, "v", -1)
+
+    if st == "mothda":
+        k = [0]
+
+        def tri(x, y, s, o, sg):
+            col = c if k[0] % 2 == 0 else c2
+            k[0] += 1
+            if o == "h":
+                ld.polygon([(x, y + bw), (x + s / 2, y), (x + s, y + bw)], fill=(*col, 230))
+            else:
+                ld.polygon([(x + bw, y), (x, y + s / 2), (x + bw, y + s)], fill=(*col, 230))
+        edges(tri, bw * 0.9)
+    elif st == "scallop":
+        def sc(x, y, s, o, sg):
+            if o == "h":
+                ld.pieslice([x, y - s / 2 + (bw / 2 if sg > 0 else bw / 2), x + s, y + s / 2 + bw / 2], 0 if sg > 0 else 180,
+                            180 if sg > 0 else 360, fill=(*c, 220))
+                ld.ellipse([x + s / 2 - 5, y + bw / 2 - 5, x + s / 2 + 5, y + bw / 2 + 5], fill=(*c2, 255))
+            else:
+                ld.pieslice([x + bw / 2 - s / 2, y, x + bw / 2 + s / 2, y + s], -90 if sg > 0 else 90, 90 if sg > 0 else 270,
+                            fill=(*c, 220))
+                ld.ellipse([x + bw / 2 - 5, y + s / 2 - 5, x + bw / 2 + 5, y + s / 2 + 5], fill=(*c2, 255))
+        edges(sc, bw * 0.95)
+    elif st == "kangura":
+        def kg(x, y, s, o, sg):
+            q = s / 4
+            if o == "h":
+                yb = y + bw if sg > 0 else y
+                yt = y + bw * 0.25 if sg > 0 else y + bw * 0.75
+                ym = (yb + yt) / 2
+                ld.polygon([(x, yb), (x, ym), (x + q, ym), (x + q, yt), (x + 3 * q, yt), (x + 3 * q, ym), (x + s, ym), (x + s, yb)],
+                           fill=(*c, 225))
+            else:
+                xb = x + bw if sg > 0 else x
+                xt = x + bw * 0.25 if sg > 0 else x + bw * 0.75
+                xm = (xb + xt) / 2
+                ld.polygon([(xb, y), (xm, y), (xm, y + q), (xt, y + q), (xt, y + 3 * q), (xm, y + 3 * q), (xm, y + s), (xb, y + s)],
+                           fill=(*c, 225))
+        edges(kg, bw * 1.3)
+    else:  # dots: a row of dots between rules, small stamp in each corner
+        def dt(x, y, s, o, sg):
+            cx, cy = (x + s / 2, y + bw / 2) if o == "h" else (x + bw / 2, y + s / 2)
+            r = bw * 0.16
+            ld.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(*(c if int(x + y) % 2 else c2), 235))
+        edges(dt, bw * 0.55)
+    canvas.alpha_composite(lay)
+    for x, y in [(mid, mid), (w - mid, mid), (mid, h - mid), (w - mid, h - mid)]:
+        ImageDraw.Draw(canvas).rectangle([x - S / 2 - 4, y - S / 2 - 4, x + S / 2 + 4, y + S / 2 + 4], fill=(*PAPER, 255))
+        stamp(canvas, motif, S, x, y, c, rng)
 
 
 def divider(canvas, cx, y, color, seed, width=360):
@@ -278,7 +435,7 @@ def divider(canvas, cx, y, color, seed, width=360):
     d.line([(cx + 34, y), (cx + width / 2, y)], fill=c, width=2)
     for s in (-1, 1):
         d.ellipse([cx + s * (width / 2 + 6) - 5, y - 5, cx + s * (width / 2 + 6) + 5, y + 5], fill=c)
-    stamp(canvas, "chakri", 50, cx, y, c, rng)
+    stamp(canvas, "C" if THEME else "chakri", 50, cx, y, c, rng)
 
 
 def arch_mask(w, h, x0, x1, y_top, y_bot):
@@ -313,7 +470,7 @@ def seal(canvas, cx, cy, r, color=MADDER, seed=1):
         ImageDraw.Draw(g).text((g.size[0] / 2, g.size[1] / 2), ch, font=f, fill=(*color, 255), anchor="mm")
         g = g.rotate(-math.degrees(a) - 90, resample=Image.BICUBIC)
         lay.alpha_composite(g, (int(c + r * 0.8 * math.cos(a) - g.size[0] / 2), int(c + r * 0.8 * math.sin(a) - g.size[1] / 2)))
-    stamp(lay, "buti", int(r * 1.0), c, c, color, rng)
+    stamp(lay, "A" if THEME else "buti", int(r * 1.0), c, c, color, rng)
     a = np.asarray(lay.getchannel("A"), float) * (0.75 + 0.25 * noise(rng, S, S, 9))
     lay.putalpha(Image.fromarray(a.astype(np.uint8)))
     canvas.alpha_composite(lay.rotate(-8, resample=Image.BICUBIC), (int(cx - S / 2), int(cy - S / 2)))
@@ -367,14 +524,14 @@ def c_cover(s, i, n, seed):
     col = rgb(s.get("color", "#a8322d"))
     im = paper(W, H, seed).convert("RGBA")
     m, pts = arch_mask(W, H, 150, W - 150, 120, 800)
-    fab = printed(W, H, s.get("ground", col), ink_for(s.get("ink", col)), s.get("motif", "buti"), seed,
+    fab = printed(W, H, s.get("ground", col), ink_for(s.get("ink", col)), s.get("motif", "A"), seed,
                   S=110, style=s.get("style", "dabu" if lum(col) < 110 else "bagru"))
     im.paste(fab, (0, 0), m)
     d = ImageDraw.Draw(im)
     d.line(pts + [pts[0]], fill=(*HALDI, 255), width=6)
     off = [(x + (-14 if x < W / 2 else 14 if x > W / 2 else 0), y - 14) for x, y in pts[1:-1]]
     d.line(off, fill=(*INK, 255), width=2)
-    border(im, "bel", INK, seed + 1, S=46, inset=22)
+    border(im, "C", INK, seed + 1, S=46, inset=22)
     d = ImageDraw.Draw(im)
     y = 840
     if s.get("kicker"):
@@ -396,12 +553,12 @@ def c_cover(s, i, n, seed):
 def c_ask(s, i, n, seed):
     col = rgb(s.get("color", "#1f3468"))
     im = paper(W, H, seed).convert("RGBA")
-    band = printed(W - 260, 300, s.get("ground", col), ink_for(col), s.get("motif", "jaal"), seed, S=90,
+    band = printed(W - 260, 300, s.get("ground", col), ink_for(col), s.get("motif", "A"), seed, S=90,
                    style="dabu" if lum(col) < 110 else "bagru")
     mk = Image.new("L", band.size, 0)
     ImageDraw.Draw(mk).rounded_rectangle([0, 0, band.size[0] - 1, band.size[1] - 1], 22, fill=255)
     im.paste(band, (130, H - 300 - 200), mk)
-    border(im, s.get("border_motif", "buti"), MADDER, seed + 2, S=50, inset=22, color2=INDIGO)
+    border(im, s.get("border_motif", "C"), MADDER, seed + 2, S=50, inset=22, color2=INDIGO)
     d = ImageDraw.Draw(im)
     y = 210
     if s.get("hindi"):
@@ -428,7 +585,7 @@ def c_ask(s, i, n, seed):
 def c_craft(s, i, n, seed):
     col = rgb(s.get("color", "#1f3468"))
     ground = s.get("ground", col)
-    im = printed(W, H, ground, ink_for(s.get("ink", col)), s.get("motif", "keri"), seed, S=150,
+    im = printed(W, H, ground, ink_for(s.get("ink", col)), s.get("motif", "A"), seed, S=150,
                  style=s.get("style", "dabu"))
     d = ImageDraw.Draw(im)
     tx0, ty0, tx1, ty1 = 140, 760, W - 140, 1210
@@ -462,8 +619,8 @@ def c_craft(s, i, n, seed):
 def c_fact(s, i, n, seed):
     col = rgb(s.get("color", "#a8322d"))
     im = paper(W, H, seed).convert("RGBA")
-    border(im, s.get("border_motif", "bel"), INK, seed + 3, S=44, inset=22)
-    strip = printed(W - 260, 400, col, ink_for(col), s.get("motif", "buti"), seed, S=96,
+    border(im, s.get("border_motif", "C"), INK, seed + 3, S=44, inset=22)
+    strip = printed(W - 260, 400, col, ink_for(col), s.get("motif", "A"), seed, S=96,
                     style="dabu" if lum(col) < 110 else "bagru")
     mk = Image.new("L", strip.size, 0)
     ImageDraw.Draw(mk).rounded_rectangle([0, 0, strip.size[0] - 1, strip.size[1] - 1], 22, fill=255)
@@ -489,7 +646,7 @@ def c_fact(s, i, n, seed):
 
 
 def c_swatches(s, i, n, seed):
-    im = paper(W, H, seed, base=(236, 223, 196)).convert("RGBA")
+    im = paper(W, H, seed, base=mix(PAPER, (200, 170, 130), 0.12)).convert("RGBA")
     d = ImageDraw.Draw(im)
     ctext(d, 110, s.get("title", ""), fit(d, s.get("title", ""), ROZHA, 70, W - 200), INK, W)
     if s.get("hindi"):
@@ -505,7 +662,7 @@ def c_swatches(s, i, n, seed):
         x0, y0 = 60 + c * (cw + gx), top + r * (ch + 40)
         sw_h = ch - 120
         c_ = rgb(it["color"])
-        sw = printed(int(cw), int(sw_h), c_, ink_for(c_), it.get("motif", ["buti", "jaal", "chakri", "keri"][k % 4]),
+        sw = printed(int(cw), int(sw_h), c_, ink_for(c_), it.get("motif", ["A", "B", "A", "B", "A", "B"][k]),
                      seed + k * 7, S=70, style="dabu" if lum(c_) < 110 else "bagru")
         ImageDraw.Draw(im).rectangle([x0 + 6, y0 + 8, x0 + cw + 6, y0 + sw_h + 8], fill=(0, 0, 0, 40))
         im.paste(sw, (int(x0), int(y0)))
@@ -521,8 +678,8 @@ def c_swatches(s, i, n, seed):
 
 def c_steps(s, i, n, seed):
     col = rgb(s.get("color", "#a8322d"))
-    im = paper(W, H, seed, base=(238, 226, 200)).convert("RGBA")
-    border(im, "buti", col, seed + 4, S=48, inset=22, color2=INK)
+    im = paper(W, H, seed, base=mix(PAPER, (200, 170, 130), 0.06)).convert("RGBA")
+    border(im, "C", col, seed + 4, S=48, inset=22, color2=INK)
     d = ImageDraw.Draw(im)
     y = 170
     if s.get("hindi"):
@@ -536,7 +693,7 @@ def c_steps(s, i, n, seed):
     rng = np.random.default_rng(seed)
     steps = s.get("steps", [])[:4]
     for k, st in enumerate(steps):
-        stamp(im, s.get("motif", "chakri"), 58, 200, y + 30, col, rng)
+        stamp(im, s.get("motif", "C"), 58, 200, y + 30, col, rng)
         d = ImageDraw.Draw(im)
         d.text((200, y + 30), str(k + 1), font=font(ROZHA, 30), fill=PAPER, anchor="mm")
         lines = wrap(d, st, font(POP, 34), W - 420)
@@ -549,7 +706,7 @@ def c_steps(s, i, n, seed):
 
 def c_quote(s, i, n, seed):
     col = rgb(s.get("color", "#1f3468"))
-    im = printed(W, H, col, ink_for(col), s.get("motif", "jaal"), seed, S=120, style="dabu" if lum(col) < 110 else "bagru")
+    im = printed(W, H, col, ink_for(col), s.get("motif", "A"), seed, S=120, style="dabu" if lum(col) < 110 else "bagru")
     d = ImageDraw.Draw(im)
     R = 400
     pap = paper(2 * R, 2 * R, seed + 9).convert("RGBA")
@@ -571,7 +728,7 @@ def c_quote(s, i, n, seed):
 def c_end(s, i, n, seed):
     col = rgb(s.get("color", "#a8322d"))
     im = paper(W, H, seed).convert("RGBA")
-    band = printed(W, 170, col, ink_for(col), "bel", seed, S=80, style="dabu" if lum(col) < 110 else "bagru")
+    band = printed(W, 170, col, ink_for(col), "B", seed, S=80, style="dabu" if lum(col) < 110 else "bagru")
     im.paste(band, (0, 0))
     im.paste(band.transpose(Image.FLIP_TOP_BOTTOM), (0, H - 170))
     seal(im, W / 2, 420, 150, MADDER, seed)
@@ -612,12 +769,12 @@ def story(s, out):
     seed = s.get("seed", 5)
     im = paper(SW, SH, seed).convert("RGBA")
     m, pts = arch_mask(SW, SH, 140, SW - 140, 150, 980)
-    fab = printed(SW, SH, col, ink_for(col), s.get("motif", "buti"), seed, S=120,
+    fab = printed(SW, SH, col, ink_for(col), s.get("motif", "A"), seed, S=120,
                   style="dabu" if lum(col) < 110 else "bagru")
     im.paste(fab, (0, 0), m)
     d = ImageDraw.Draw(im)
     d.line(pts + [pts[0]], fill=(*HALDI, 255), width=6)
-    border(im, "bel", INK, seed + 1, S=50, inset=24)
+    border(im, "C", INK, seed + 1, S=50, inset=24)
     d = ImageDraw.Draw(im)
     y = 1030
     if s.get("kicker"):
@@ -712,7 +869,7 @@ def wood_block(S):
 
 def reel_end(e, seed):
     im = paper(RW, RH, seed).convert("RGBA")
-    band = printed(RW, 220, e.get("color", "#a8322d"), ink_for(e.get("color", "#a8322d")), "bel", seed, S=90)
+    band = printed(RW, 220, e.get("color", "#a8322d"), ink_for(e.get("color", "#a8322d")), "B", seed, S=90)
     im.paste(band, (0, 0))
     im.paste(band.transpose(Image.FLIP_TOP_BOTTOM), (0, RH - 220))
     seal(im, RW / 2, 560, 170, MADDER, seed)
@@ -783,7 +940,7 @@ def reel(spec, out):
         while done < len(positions) and t >= stamp_times[done]:
             x, y_, ri = positions[done]
             r = rows[ri]
-            stamp(settled, r.get("motif", "buti"), S, x, y_, ink_for(r["color"]) if abs(lum(rgb(r["color"])) - lum(rgb(ground))) < 70 else rgb(r["color"]),
+            stamp(settled, r.get("motif", ["A", "B", "A", "B", "A"][ri]), S, x, y_, ink_for(r["color"]) if abs(lum(rgb(r["color"])) - lum(rgb(ground))) < 70 else rgb(r["color"]),
                   rng, rng.normal(0, 0.03))
             done += 1
         fr = settled.copy()
@@ -817,9 +974,25 @@ def reel(spec, out):
     print(f"{out}  ({total:.1f}s, blockprint, {len(positions)} stamps)")
 
 
+def preview(out):
+    """Sheet showing the day's motifs, repeat and border, to look at before rendering."""
+    im = paper(1080, 1350, 1).convert("RGBA")
+    border(im, "C", INK, 2, S=48, inset=22, color2=MADDER)
+    rng = np.random.default_rng(3)
+    for k, (m, x) in enumerate([("A", 270), ("B", 540), ("C", 810)]):
+        stamp(im, m, 220, x, 250, [MADDER, INDIGO, INK][k], rng)
+    fab = printed(840, 820, "#a8322d", ink_for("#a8322d"), "A", 5, S=130, style="dabu")
+    im.paste(fab, (120, 420))
+    im.convert("RGB").save(out, "JPEG", quality=88)
+    print(out)
+
+
 if __name__ == "__main__":
     mode, sp, out = sys.argv[1], sys.argv[2], sys.argv[3]
     spec = json.load(open(sp))
+    if spec.get("date"):
+        set_theme(patterns.theme_for(spec["date"]))
+        print("pattern of the day:", patterns.describe(THEME))
     if mode == "carousel":
         carousel(spec, out)
     elif mode == "story":
