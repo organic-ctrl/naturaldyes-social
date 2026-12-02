@@ -36,6 +36,31 @@ Style notes (from 2 reference reels the user sent on 27 Nov; written from the vi
   5. End card: quiet and branded (off-white paper, logo or name, one CTA), not a busy info card.
   6. Carousels: same rules. Fewer words per slide, more full-bleed colour/fabric, facts in the caption.
 
+## TRADITIONAL LOOK – the default from 3 Dec 2026 (user, 2 Dec: "daily same type ki post or reel dal rhe ho, isko change krke thoda traditional krdo")
+The user felt every day looked the same (same editorial carousel, collage reel every time) and wants it more traditional.
+This section OVERRIDES the older format rules below wherever they clash.
+- **Tool:** `tools/heritage.py` (docstring has every field; examples in `tools/examples/heritage/`). Hand-block-print
+  borders and fabrics (buti, keri/paisley, jaal, chakri, bel motifs), handmade-paper backgrounds, jharokha arch,
+  madder-red seal, and Hindi in Devanagari next to the English. Write ONLY Hindi you are sure is correct; else leave it out.
+- **Carousel (every day):** `python3 tools/heritage.py carousel posts/YYYY-MM-DD/spec.json posts/YYYY-MM-DD`.
+  Map column C's cover tag: series → `cover`, question → `ask`, education → `cover` with a kicker, statement → `quote`,
+  boxed → `craft`. Middle slides: mix `fact`, `swatches`, `craft`, `steps`, `quote`; never two identical types in a row,
+  and never the same type order as the day before (check yesterday's spec.json). Change the motif, border and seed
+  every day. Last slide `end`. Facts and Latin names still go in the caption; text rules from step 2 still apply.
+- **Calendar story:** `python3 tools/heritage.py story stories/specs/YYYY-MM-DD.json stories/YYYY-MM-DD.jpg` (question / poll card
+  with a Hindi line), instead of make_media.py. The second story (step 3b) stays as it is.
+- **Reels: a different FORMAT each time, never the same format two reels in a row:**
+  - Mon → `blockprint` (`python3 tools/heritage.py reel …`): a wooden block stamps the cloth row by row, one product
+    shade per row, tanpura-style music. Change motifs, ground and colours every time.
+  - Wed → column D's style tag (photostory / quiz / news / compare / steps …); if none, whichever was used least recently.
+  - Fri → `collage` with a traditional shape (kurta, pot, mandala, lotus, or a Hindi/English word such as रंग / INDIGO).
+  - If the day's planned format would repeat the previous reel's format, swap to the next one in this list.
+- **Traditional topics to weave in** (well-established craft facts only, always tied back to our products):
+  Bagru dabu (mud-resist) and Sanganeri block printing near Jaipur, Ajrakh, bandhani and leheriya tie-dye, kalamkari,
+  indigo vats, haldi/madder/lac in Indian textile history, Holi and festival colours, wedding palettes, the chhipa
+  printer communities. Never claim our products were used in a specific craft or by a specific artisan unless the
+  calendar says so.
+
 ## Product knowledge (READ FIRST)
 `data/products.json` is the single source of truth: 27 extract products (source, Latin name, part used,
 fresh/waste, antibacterial flag, shade hex), 29 natural dyes, 11 mordants and the company facts (40% lower carbon footprint,

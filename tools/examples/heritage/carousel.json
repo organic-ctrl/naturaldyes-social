@@ -1,0 +1,13 @@
+{"seed": 31, "slides": [
+ {"type": "ask", "hindi": "पौधे का कौन सा हिस्सा?", "text": "Root, bark, seed, petal, peel, leaf, resin: which makes which colour?", "color": "#e42d30", "motif": "jaal"},
+ {"type": "fact", "num": "01", "hindi": "जड़ · मजीठ", "title": "Root: Turkey Red", "body": "Madder root (Rubia tinctorum) gives our Turkey Red Extract RT.", "color": "#e42d30", "motif": "keri"},
+ {"type": "swatches", "title": "Bark, Seed, Petal, Peel", "hindi": "छाल · बीज · पंखुड़ी · छिलका", "items": [
+   {"name": "Jaipur Pink", "hindi": "छाल", "sub": "sappan wood", "color": "#ce697c", "motif": "buti"},
+   {"name": "Candy Orange", "hindi": "बीज", "sub": "annatto", "color": "#fac439", "motif": "jaal"},
+   {"name": "Sun Yellow", "hindi": "पंखुड़ी", "sub": "marigold", "color": "#e8ec1f", "motif": "chakri"},
+   {"name": "Onion Peel", "hindi": "छिलका", "sub": "onion skin", "color": "#e4e12d", "motif": "keri"}]},
+ {"type": "fact", "num": "02", "hindi": "पत्ती · शहतूत", "title": "Leaf: Olive Green", "body": "Mulberry leaves give our Olive Green Extract, marked antibacterial on our product list.", "color": "#65b062", "motif": "bel"},
+ {"type": "craft", "name": "Lac", "hindi": "लाख", "place": "Resin · natural, not plant-based", "body": "Lac resin and lac waste water give our Wine Red 2001, 3001 and 4001.", "color": "#c11172", "motif": "keri", "style": "dabu"},
+ {"type": "quote", "hindi": "हर हिस्से में एक रंग छिपा है।", "english": "Every part holds a colour. You just have to look.", "color": "#3c58ac", "motif": "jaal"},
+ {"type": "end", "line1": "Seven parts.", "line2": "Seven colours.", "cta": "Comment SAMPLE and we'll DM you", "color": "#e42d30"}
+]}
