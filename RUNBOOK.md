@@ -186,7 +186,7 @@ line or chapter words. Concepts used so far:
 plant waste to colour (text cards, 16 Nov) · onion peel: kitchen waste to yellow (photostory, posted 15 Nov) · fibre test · shibori story · indigo leaf to blue · natural vs synthetic ·
 dye-source tour · mordants · news · plant waste to colour (photostory) · mini workshop: using an extract ·
 over-dyeing quiz · wedding-season palette · year in colour 2026 ·
-three oranges, one seed: annatto grades (pour, 18 Nov) · pomegranate peel to Mallow Gold (photostory, 20 Nov) · Esstebio Indigo: leaf to blue (photostory, 23 Nov) · wastewater numbers BOD/COD/SS: natural vs synthetic (compare, 25 Nov) · lac: resin & waste water to Wine Red (photostory, 27 Nov) · one dye bath, many shades: mordants (collage pot, 30 Nov).
+three oranges, one seed: annatto grades (pour, 18 Nov) · pomegranate peel to Mallow Gold (photostory, 20 Nov) · Esstebio Indigo: leaf to blue (photostory, 23 Nov) · wastewater numbers BOD/COD/SS: natural vs synthetic (compare, 25 Nov) · lac: resin & waste water to Wine Red (photostory, 27 Nov) · one dye bath, many shades: mordants (collage pot, 30 Nov) · news: banana peel as a bio-mordant for marigold silk (collage word PEEL, 2 Dec).
 Fresh ideas for after 15 Dec: myth vs fact, top 3 benefits, the science of colour fastness, water & ETP savings,
 farmers behind the dyes, extracts vs raw powders, block printing with natural dyes, colour of the month,
 dyeing at home vs at mill scale, how to store dye extracts, eco-printing with leaves, indigo vat chemistry made
@@ -195,6 +195,7 @@ simple, Holi/festival colours, customer creations.
 ## Collage concepts used (never repeat a shape+idea; never the same shape twice in a row)
 (tools/examples/collage/ holds test examples only: tree/waste colours, word JAIPUR, lotus pinks – those three ideas count as used)
 - 30 Nov · pot · sand · "one dye bath, many shades": Mallow Gold with alum / tin / copper / iron (mordants topic)
+- 2 Dec · word PEEL · dusk · "fruit peel as a mordant?": peel/petal-waste yellows Sun Yellow, Onion Peel Bright, Onion Peel, Mallow Gold (news: banana-peel biomordant study)
 
 ## Rules
 - Only make claims that are already in the calendar or that are well established about natural dyes. No prices, no certifications.

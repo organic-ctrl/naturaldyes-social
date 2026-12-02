@@ -1,0 +1,15 @@
+{
+ "slides": [
+  {"type": "series", "name": "APSARA YELLOW", "script": "Natural", "bold": "Dye", "series": "Story Series",
+   "image": {"swatch": "itajime", "color": "#cead5b", "seed": 121}},
+  {"type": "spotlight", "name": "Himalayan Rhubarb", "local": "Revand Chini", "latin": "Rheum emodi",
+   "image": {"scene": "powder", "color": "#cead5b", "seed": 122}},
+  {"type": "point", "num": "01", "title": "Colour from the stem",
+   "body": "Apsara Yellow is made from the stem of cultivated Himalayan rhubarb, machine-processed for steady batches.",
+   "color": "#b08a2e", "image": {"scene": "liquid", "color": "#cead5b", "seed": 123}},
+  {"type": "labels", "title": "Our Yellow Family",
+   "labels": ["Apsara Yellow · rhubarb", "Cedar Yellow · myrobalan", "Sun Yellow · marigold", "Onion Peel · onion skin"],
+   "colors": ["#cead5b", "#cbc974", "#e8ec1f", "#e4e12d"]},
+  {"type": "end", "line1": "Gold from the mountains.", "line2": "Made in Jaipur.", "cta": "DM us for samples"}
+ ]
+}
