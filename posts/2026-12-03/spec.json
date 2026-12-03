@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-03",
+ "seed": 47,
+ "slides": [
+  {
+   "type": "ask",
+   "hindi": "पौधे का कौन सा हिस्सा?",
+   "text": "Root, bark, seed, petal, peel, leaf, resin. Which gives which colour?",
+   "color": "#c11172"
+  },
+  {
+   "type": "swatches",
+   "title": "Root, bark, seed",
+   "items": [
+    {
+     "name": "Turkey Red",
+     "hindi": "जड़",
+     "sub": "madder root",
+     "color": "#e42d30"
+    },
+    {
+     "name": "Cuttak Blue",
+     "hindi": "जड़",
+     "sub": "alkanet root",
+     "color": "#8a4fad"
+    },
+    {
+     "name": "Jaipur Pink",
+     "hindi": "छाल",
+     "sub": "sappan wood",
+     "color": "#ce697c"
+    },
+    {
+     "name": "Candy Orange",
+     "hindi": "बीज",
+     "sub": "annatto seeds",
+     "color": "#f57818"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "num": "01",
+   "hindi": "पंखुड़ी · गेंदा",
+   "title": "Petal: Sun Yellow",
+   "body": "Marigold petals, a waste stream, become our bright Sun Yellow Extract.",
+   "color": "#e8ec1f"
+  },
+  {
+   "type": "craft",
+   "name": "Peel",
+   "hindi": "छिलका",
+   "place": "Kitchen waste · onion skin",
+   "body": "Onion peels give our Onion Peel and Onion Peel Bright extracts.",
+   "color": "#f0cd09",
+   "style": "bagru"
+  },
+  {
+   "type": "fact",
+   "num": "02",
+   "hindi": "पत्ती · शहतूत",
+   "title": "Leaf: Olive Green",
+   "body": "Mulberry leaves give our Olive Green Extract, marked antibacterial on our list.",
+   "color": "#65b062"
+  },
+  {
+   "type": "quote",
+   "hindi": "लाख से गहरा लाल",
+   "english": "Resin: lac gives Wine Red. Natural, from an insect, not a plant.",
+   "color": "#c11172"
+  },
+  {
+   "type": "end",
+   "line1": "Seven sources.",
+   "line2": "Seven colours.",
+   "cta": "Comment SAMPLE and we'll DM you",
+   "color": "#e42d30"
+  }
+ ]
+}
