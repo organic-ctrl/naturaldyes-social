@@ -538,7 +538,7 @@ def c_cover(s, i, n, seed):
         ctext(d, y, s["kicker"], font(TIRO, 34), MADDER, W)
         y += 60
     if s.get("hindi"):
-        f = fit(d, s["hindi"], TIRO, 150, W - 220)
+        f = fit(d, s["hindi"], TIRO, 150 if not s.get("sub") else 92, W - 220)  # smaller with a sub-line, keeps the footer clear
         ctext(d, y - 10, s["hindi"], f, INK, W)
         y += int(f.size * 1.35)
     f = fit(d, s.get("title", ""), ROZHA, 92, W - 220)

@@ -64,6 +64,68 @@
    "density": 0.85
   }
  },
+ "2026-12-04": {
+  "coarse_a": "geometric:nested123",
+  "combo": "geometric:nested123/booti:1lensFalse:rosette:4roundinnerring/ogee/kangura/gulabi",
+  "sig": "de9887842981",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "geometric",
+     "kind": "nested",
+     "n": 12,
+     "inner": 0.66,
+     "rings": 3,
+     "spokes": 16
+    },
+    "B": {
+     "family": "booti",
+     "pairs": 1,
+     "leaf": "lens",
+     "angle": 39.8,
+     "sway": 0.045,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 4,
+        "shape": "round",
+        "r0": 0.193,
+        "r1": 0.46,
+        "w": 0.081,
+        "off": 0.0,
+        "hole": "inner"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     },
+     "buds": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "teardrop",
+       "r0": 0.188,
+       "r1": 0.46,
+       "w": 0.099,
+       "off": 0.0,
+       "hole": "inner"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    }
+   },
+   "layout": "ogee",
+   "border": "kangura",
+   "paper": "gulabi",
+   "scale": 0.91,
+   "density": 1.25
+  }
+ },
  "2026-12-07": {
   "coarse_a": "booti:1lensFalse:rosette:5spadenonestar",
   "combo": "booti:1lensFalse:rosette:5spadenonestar/keri:dotsTrue/mirror/scallop/kraft",

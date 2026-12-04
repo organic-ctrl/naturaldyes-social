@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-04",
+ "seed": 61,
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "सीख · Learn",
+   "hindi": "कचरे से रंग",
+   "title": "Circular by design",
+   "sub": "30% from waste · 95% solvent recovered",
+   "color": "#abb45b"
+  },
+  {
+   "type": "fact",
+   "num": "01",
+   "hindi": "पौधों का कचरा",
+   "title": "30% from plant waste",
+   "body": "Almost a third of our colours start as plant waste, so we lean less on farmland.",
+   "color": "#965555"
+  },
+  {
+   "type": "swatches",
+   "title": "What others throw away",
+   "items": [
+    {
+     "name": "Mallow Gold",
+     "hindi": "अनार",
+     "sub": "peel",
+     "color": "#abb45b"
+    },
+    {
+     "name": "Onion Peel",
+     "hindi": "प्याज़",
+     "sub": "peel",
+     "color": "#e4e12d"
+    },
+    {
+     "name": "Sun Yellow",
+     "hindi": "गेंदा",
+     "sub": "petals",
+     "color": "#e8ec1f"
+    },
+    {
+     "name": "Garnet Brown",
+     "hindi": "बबूल",
+     "sub": "bark",
+     "color": "#ac856c"
+    },
+    {
+     "name": "Nut Brown",
+     "hindi": "सुपारी",
+     "sub": "nut",
+     "color": "#965555"
+    },
+    {
+     "name": "Wine Red 3001",
+     "hindi": "लाख",
+     "sub": "resin",
+     "color": "#c11172"
+    }
+   ]
+  },
+  {
+   "type": "craft",
+   "name": "Marigold",
+   "hindi": "गेंदा",
+   "place": "Petal waste · Sun Yellow",
+   "body": "Flowers that would be thrown away become our bright Sun Yellow Extract.",
+   "color": "#e8ec1f",
+   "style": "bagru"
+  },
+  {
+   "type": "fact",
+   "num": "02",
+   "hindi": "सुपारी और लाख",
+   "title": "Even waste water",
+   "body": "Nut Brown and Wine Red come from areca nut and lac waste water.",
+   "color": "#c11172"
+  },
+  {
+   "type": "steps",
+   "title": "95% solvent recovered",
+   "hindi": "विलायक",
+   "steps": [
+    "Extract the colour",
+    "Recover the solvent",
+    "Reuse 95% of it"
+   ],
+   "color": "#1f3468"
+  },
+  {
+   "type": "quote",
+   "hindi": "जो फेंका जाता था, वही अब रंग है",
+   "english": "What was thrown away is now colour.",
+   "color": "#e42d30"
+  },
+  {
+   "type": "fact",
+   "num": "03",
+   "hindi": "किसान",
+   "title": "Crops on waste land",
+   "body": "Some crops grow as intercrops on waste land: no effect on the food chain, extra income for farmers.",
+   "color": "#65b062"
+  },
+  {
+   "type": "craft",
+   "name": "Cleaner water",
+   "hindi": "साफ़ पानी",
+   "place": "80% lesser ETP cost",
+   "body": "In tests, wastewater BOD fell from 318.4 with synthetic dyeing to 5.1 with natural.",
+   "color": "#3c58ac",
+   "style": "dabu"
+  },
+  {
+   "type": "end",
+   "line1": "Waste in.",
+   "line2": "Colour out.",
+   "cta": "Comment SHADE for the shade card",
+   "color": "#abb45b"
+  }
+ ]
+}
