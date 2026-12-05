@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-05",
+ "seed": 73,
+ "slides": [
+  {"type": "quote", "hindi": "मंदिर के फूल, कपड़े का रंग", "english": "From temple flowers to textile colour.", "color": "#e8ec1f"},
+  {"type": "steps", "title": "Petals to Sun Yellow", "hindi": "गेंदे की पंखुड़ियाँ", "steps": ["Collect marigold petal waste", "Extract the colour", "Ready for your dye bath"], "color": "#c99a2e"},
+  {"type": "fact", "num": "01", "hindi": "गेंदा", "title": "Tagetes erecta", "body": "Sun Yellow Extract starts as marigold petals: a waste stream turned into a bright, sunny yellow.", "color": "#e8ec1f"},
+  {"type": "swatches", "title": "Sun Yellow & friends", "items": [
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "petals", "color": "#e8ec1f"},
+    {"name": "Onion Peel Bright", "hindi": "प्याज़", "sub": "peels", "color": "#f0cd09"},
+    {"name": "Cedar Yellow", "hindi": "हरड़", "sub": "fruit", "color": "#cbc974"},
+    {"name": "Apsara Yellow", "sub": "stem", "color": "#cead5b"}
+  ]},
+  {"type": "end", "line1": "Sunny by nature.", "line2": "Yellow, naturally.", "cta": "DM us for samples", "color": "#e8ec1f"}
+ ]
+}
