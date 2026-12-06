@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-06",
+ "seed": 58,
+ "slides": [
+  {"type": "craft", "name": "The Browns", "hindi": "भूरे रंग", "place": "Bark · nut · sap · fruit", "body": "Six earth tones from bark, nuts, sap and fruit. Swipe through the collection.", "color": "#be775a", "style": "bagru"},
+  {"type": "fact", "num": "01", "hindi": "कत्था", "title": "Michigan Brown", "body": "Our Michigan Brown Extract comes from the sap of black catechu (kattha).", "color": "#be775a"},
+  {"type": "swatches", "title": "Six shades of earth", "hindi": "मिट्टी के रंग", "items": [
+    {"name": "Michigan Brown", "hindi": "कत्था", "sub": "catechu", "color": "#be775a"},
+    {"name": "Garnet Brown", "hindi": "बबूल", "sub": "acacia bark", "color": "#ac856c"},
+    {"name": "Bark Brown", "hindi": "अर्जुन", "sub": "arjuna", "color": "#b69472"},
+    {"name": "Nut Brown", "hindi": "सुपारी", "sub": "areca nut", "color": "#965555"},
+    {"name": "Crafty Brown", "hindi": "अखरोट", "sub": "walnut skin", "color": "#6b4a2b"},
+    {"name": "Cedar Grey", "hindi": "हरड़", "sub": "myrobalan", "color": "#868885"}
+  ]},
+  {"type": "fact", "num": "02", "hindi": "बबूल · सुपारी", "title": "Browns from waste", "body": "Garnet Brown starts as acacia bark waste. Nut Brown starts as areca nut waste.", "color": "#965555"},
+  {"type": "steps", "title": "Pick your brown", "hindi": "अपना रंग चुनें", "steps": ["Warm and reddish: Nut Brown", "Soft and sandy: Bark Brown", "Deep and woody: Crafty Brown", "Cool and quiet: Cedar Grey"], "color": "#ac856c"},
+  {"type": "quote", "hindi": "धरती का रंग, कपड़े पर।", "english": "The colour of the earth, on cloth.", "color": "#6b4a2b"},
+  {"type": "end", "line1": "Rooted in earth.", "line2": "Brown, naturally.", "cta": "Comment SHADE for the shade card", "color": "#be775a"}
+ ]
+}
