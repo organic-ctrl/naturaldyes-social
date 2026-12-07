@@ -1,0 +1,16 @@
+{
+  "hook": {"line1": "A lab in Jaipur.", "line2": "A dye house anywhere.", "line3": "What happens in between?",
+           "image": {"swatch": "ombre", "color": "#ce697c", "seed": 211}},
+  "title": {"big1": "FROM LAB", "big2": "TO VAT", "italic": "How our natural colour is made",
+            "info": ["R&D · ECH, University of Rajasthan", "Production · Shikarpura Road, Jaipur"]},
+  "chapters": [
+    {"image": {"swatch": "itajime", "color": "#3c58ac", "seed": 212}, "title": "Research.", "sub": "Our R&D lab, Jaipur"},
+    {"image": {"swatch": "kumo", "color": "#abb45b", "seed": 213}, "title": "Source.", "sub": "Plants, peels, petals and resin"},
+    {"image": {"swatch": "spiral", "color": "#c11172", "seed": 214}, "title": "Refine.", "sub": "Concentrated for commercial dyeing"},
+    {"image": {"swatch": "arashi", "color": "#be775a", "seed": 215}, "title": "Recover.", "sub": "95% of the solvent, reused"},
+    {"image": {"swatch": "chevron", "color": "#65b062", "seed": 216}, "title": "Verify.", "sub": "100% bio-based carbon, C-14 tested"},
+    {"image": {"swatch": "sunburst", "color": "#ce697c", "seed": 217}, "title": "Colour.", "sub": "Ready for your dye house"}
+  ],
+  "end": {"line1": "Researched in Jaipur.", "line2": "Dyed in your mill.",
+          "name": "Sodhani Biotech", "role": "Natural dyes & dye extracts · Jaipur", "cta": "DM us for samples"}
+}

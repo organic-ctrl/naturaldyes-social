@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-07",
+ "seed": 73,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rang Kahani", "hindi": "गुलाबी", "title": "Jaipur Pink", "sub": "Story Series · from sappan wood", "color": "#ce697c"},
+  {"type": "fact", "num": "01", "hindi": "गुलाबी नगर", "title": "Named for home", "body": "Jaipur is the Pink City. Our Jaipur Pink Extract carries its name.", "color": "#ce697c"},
+  {"type": "craft", "name": "Sappan wood", "place": "Caesalpinia sappan · Pathangi", "body": "A warm pink drawn from the wood of the sappan tree.", "color": "#ce697c", "style": "dabu"},
+  {"type": "steps", "title": "From tree to tint", "hindi": "लकड़ी से रंग", "steps": ["Sappan trees, cultivated", "Colour extracted by machine", "Concentrated as Jaipur Pink", "Ready for your dye bath"], "color": "#b5566a"},
+  {"type": "swatches", "title": "Pinks & reds, naturally", "hindi": "लाल और गुलाबी", "items": [
+    {"name": "Jaipur Pink", "sub": "sappan wood", "color": "#ce697c"},
+    {"name": "Cochineal", "sub": "cochineal insect", "color": "#ef2789"},
+    {"name": "Wine Red 4001", "hindi": "लाख", "sub": "lac", "color": "#cb379d"},
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"}
+  ]},
+  {"type": "quote", "hindi": "गुलाबी नगर का गुलाबी रंग।", "english": "The Pink City's own pink.", "color": "#ce697c"},
+  {"type": "fact", "num": "02", "hindi": "जीवाणुरोधी", "title": "Marked antibacterial", "body": "Jaipur Pink is one of the extracts marked antibacterial on our product list.", "color": "#b5566a"},
+  {"type": "craft", "name": "A trade colour", "place": "Asia · centuries", "body": "Sappan wood has been traded across Asia for centuries for its reds and pinks.", "color": "#ce697c", "style": "bagru"},
+  {"type": "fact", "num": "03", "title": "Mordant sets the mood", "body": "With alum, sappan stays pink. With iron, it leans towards purple.", "color": "#8a4f6e"},
+  {"type": "end", "line1": "Named for our city.", "line2": "Pink, naturally.", "cta": "DM us for samples", "color": "#ce697c"}
+ ]
+}
