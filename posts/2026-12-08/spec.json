@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-08",
+ "seed": 88,
+ "slides": [
+  {"type": "ask", "hindi": "रंग कहाँ बनता है?", "text": "Where is our colour made?", "color": "#3c58ac"},
+  {"type": "fact", "num": "01", "hindi": "प्रयोगशाला", "title": "It starts in the lab", "body": "Our R&D facility sits at ECH, University of Rajasthan, on JLN Marg, Jaipur.", "color": "#3c58ac"},
+  {"type": "craft", "name": "Production unit", "hindi": "कारखाना", "place": "Shikarpura Road · Jaipur", "body": "Where extracts are made, and 95% of the solvent is recovered after extraction.", "color": "#e42d30", "style": "dabu"},
+  {"type": "quote", "hindi": "जयपुर में बना रंग।", "english": "Colour, made in Jaipur.", "color": "#cead5b"},
+  {"type": "end", "line1": "Lab to dye house,", "line2": "all in Jaipur.", "cta": "Want a visit or samples? DM us", "color": "#3c58ac"}
+ ]
+}

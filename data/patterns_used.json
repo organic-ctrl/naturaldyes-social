@@ -348,5 +348,52 @@
    "scale": 0.81,
    "density": 1.19
   }
+ },
+ "2026-12-08": {
+  "coarse_a": "geometric:chakra123",
+  "combo": "geometric:chakra123/lotus:72teardropTrue/ogee/mothda/gulabi",
+  "sig": "27f6a20e523e",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "geometric",
+     "kind": "chakra",
+     "n": 12,
+     "inner": 0.45,
+     "rings": 3,
+     "spokes": 16
+    },
+    "B": {
+     "family": "lotus",
+     "petals": 7,
+     "span": 151.7,
+     "layers": 2,
+     "shape": "teardrop",
+     "cup": true,
+     "dots": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "ellipse",
+       "r0": 0.216,
+       "r1": 0.46,
+       "w": 0.12,
+       "off": 0.0,
+       "hole": "none"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    }
+   },
+   "layout": "ogee",
+   "border": "mothda",
+   "paper": "gulabi",
+   "scale": 0.94,
+   "density": 1.2
+  }
  }
 }
