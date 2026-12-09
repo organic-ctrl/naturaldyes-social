@@ -395,5 +395,93 @@
    "scale": 0.94,
    "density": 1.2
   }
+ },
+ "2026-12-09": {
+  "coarse_a": "rosette:5heartinner|5teardropinner|5heartnonedots",
+  "combo": "rosette:5heartinner|5teardropinner|5heartnonedots/booti:3ellipseTrue:rosette:6teardropveinstar/grid/scallop/chai",
+  "sig": "9de9011333d1",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "heart",
+       "r0": 0.193,
+       "r1": 0.46,
+       "w": 0.129,
+       "off": 0.0,
+       "hole": "inner"
+      },
+      {
+       "n": 5,
+       "shape": "teardrop",
+       "r0": 0.136,
+       "r1": 0.313,
+       "w": 0.071,
+       "off": 0.5,
+       "hole": "inner"
+      },
+      {
+       "n": 5,
+       "shape": "heart",
+       "r0": 0.062,
+       "r1": 0.166,
+       "w": 0.046,
+       "off": 0.5,
+       "hole": "none"
+      }
+     ],
+     "centre": "dots",
+     "dots": 8
+    },
+    "B": {
+     "family": "booti",
+     "pairs": 3,
+     "leaf": "ellipse",
+     "angle": 47.4,
+     "sway": -0.078,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "teardrop",
+        "r0": 0.226,
+        "r1": 0.46,
+        "w": 0.092,
+        "off": 0.5,
+        "hole": "vein"
+       }
+      ],
+      "centre": "star",
+      "dots": 0
+     },
+     "buds": true
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "ellipse",
+       "r0": 0.216,
+       "r1": 0.46,
+       "w": 0.116,
+       "off": 0.5,
+       "hole": "none"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    }
+   },
+   "layout": "grid",
+   "border": "scallop",
+   "paper": "chai",
+   "scale": 1.01,
+   "density": 1.16
+  }
  }
 }

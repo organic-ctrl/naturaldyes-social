@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-09",
+ "seed": 94,
+ "slides": [
+  {"type": "cover", "kicker": "रंग पाठ · Colour lesson", "hindi": "पीला", "title": "The Yellows of Nature", "sub": "Seven plants, seven yellows", "color": "#f0cd09"},
+  {"type": "fact", "num": "01", "hindi": "हरड़", "title": "Fruit and stem", "body": "Cedar Yellow comes from myrobalan fruit. Apsara Yellow from the stem of Himalayan rhubarb.", "color": "#cead5b"},
+  {"type": "craft", "name": "Haldi", "hindi": "हल्दी", "place": "Jonquil Yellow · turmeric", "body": "The kitchen yellow India has dyed cloth with for centuries, in our natural dye range.", "color": "#e3b505", "style": "bagru"},
+  {"type": "swatches", "title": "Flowers and peels", "hindi": "फूल · छिलका", "items": [
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "marigold petals", "color": "#e8ec1f"},
+    {"name": "Primrose Yellow", "hindi": "हरसिंगार", "sub": "night jasmine", "color": "#e8a23a"},
+    {"name": "Safflower", "hindi": "कुसुम", "sub": "kusum flowers", "color": "#e0b23c"},
+    {"name": "Onion Peel", "hindi": "प्याज़ का छिलका", "sub": "onion skin", "color": "#e4e12d"}
+  ]},
+  {"type": "fact", "num": "02", "hindi": "कचरे से रंग", "title": "Yellow from waste", "body": "Marigold petals and onion skins would be thrown away. We turn them into Sun Yellow and Onion Peel.", "color": "#e4e12d"},
+  {"type": "quote", "hindi": "पीला, धूप का रंग।", "english": "Yellow, the colour of sunlight.", "color": "#cbc974"},
+  {"type": "end", "line1": "Seven yellows,", "line2": "one natural palette.", "cta": "Comment SHADE for the shade card", "color": "#cead5b"}
+ ]
+}
