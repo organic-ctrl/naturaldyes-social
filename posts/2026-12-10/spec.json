@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-10",
+ "seed": 131,
+ "slides": [
+  {"type": "quote", "hindi": "रंग वही, असर अलग।", "english": "Same colour. A different footprint.", "color": "#e42d30"},
+  {"type": "fact", "num": "01", "hindi": "स्रोत", "title": "Where colour starts", "body": "Synthetic dyes start in petrochemicals. Ours start in roots, bark, petals, peels and lac.", "color": "#ac856c"},
+  {"type": "swatches", "title": "Our sources", "hindi": "प्रकृति से", "items": [
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"},
+    {"name": "Esstebio Indigo", "hindi": "नील", "sub": "indigo leaf", "color": "#3c58ac"},
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "marigold petals", "color": "#e8ec1f"},
+    {"name": "Wine Red 3001", "hindi": "लाख", "sub": "lac resin", "color": "#c11172"}
+  ]},
+  {"type": "fact", "num": "02", "hindi": "कार्बन", "title": "40% lower carbon", "body": "Our life-cycle assessment shows a 40% lower carbon footprint for our dye.", "color": "#65b062"},
+  {"type": "steps", "title": "Cleaner wastewater", "hindi": "पानी", "steps": ["BOD: 318.4 synthetic, 5.1 natural", "COD: 274.1 synthetic, 8.0 natural", "Suspended solids: 270.6 vs 6.3"], "color": "#3e55ae"},
+  {"type": "fact", "num": "03", "hindi": "कम ख़र्च", "title": "80% lesser ETP cost", "body": "Cleaner water leaving the dye bath means far less to treat in the effluent plant.", "color": "#cead5b"},
+  {"type": "craft", "name": "Bagru", "hindi": "बगरू", "place": "Near Jaipur · Rajasthan", "body": "Natural came first. Block printers here have dyed with indigo and myrobalan since long before synthetic dyes.", "color": "#3c58ac", "style": "dabu"},
+  {"type": "fact", "num": "04", "hindi": "जैव-आधारित", "title": "100% bio-based carbon", "body": "A Carbon-14 test found no evidence of petrochemical carbon in our dye.", "color": "#be775a"},
+  {"type": "swatches", "title": "30% from plant waste", "hindi": "कचरे से रंग", "items": [
+    {"name": "Mallow Gold", "hindi": "अनार का छिलका", "sub": "pomegranate peel", "color": "#abb45b"},
+    {"name": "Onion Peel", "hindi": "प्याज़ का छिलका", "sub": "onion skin", "color": "#e4e12d"},
+    {"name": "Nut Brown", "hindi": "सुपारी", "sub": "areca nut", "color": "#965555"},
+    {"name": "Wine Red 2001", "hindi": "लाख", "sub": "lac waste water", "color": "#cf1794"}
+  ]},
+  {"type": "end", "line1": "Same colour,", "line2": "a lighter footprint.", "cta": "Comment SAMPLE and we'll DM you", "color": "#e42d30"}
+ ]
+}
