@@ -555,5 +555,52 @@
    "scale": 1.07,
    "density": 0.95
   }
+ },
+ "2026-12-11": {
+  "coarse_a": "lotus:71spadeFalse",
+  "combo": "lotus:71spadeFalse/geometric:nested83/diagonal/dots/haldi",
+  "sig": "cada4a372a9e",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "lotus",
+     "petals": 7,
+     "span": 171.9,
+     "layers": 1,
+     "shape": "spade",
+     "cup": false,
+     "dots": true
+    },
+    "B": {
+     "family": "geometric",
+     "kind": "nested",
+     "n": 8,
+     "inner": 0.59,
+     "rings": 3,
+     "spokes": 8
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "heart",
+       "r0": 0.137,
+       "r1": 0.46,
+       "w": 0.052,
+       "off": 0.5,
+       "hole": "inner"
+      }
+     ],
+     "centre": "dot",
+     "dots": 0
+    }
+   },
+   "layout": "diagonal",
+   "border": "dots",
+   "paper": "haldi",
+   "scale": 1.0,
+   "density": 0.91
+  }
  }
 }

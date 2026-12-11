@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-11",
+ "seed": 211,
+ "slides": [
+  {"type": "craft", "name": "Olive Green", "hindi": "शहतूत", "place": "Mulberry leaves · Morus", "body": "A green that grows on trees. Our Olive Green Extract starts with the leaf.", "color": "#65b062", "style": "bagru"},
+  {"type": "fact", "num": "01", "hindi": "पत्ती", "title": "Green from leaves", "body": "Made from the leaves of cultivated mulberry plants, then extracted by machine for steady batches.", "color": "#65b062"},
+  {"type": "swatches", "title": "Pair it with", "hindi": "रंगों की जोड़ी", "items": [
+    {"name": "Olive Green", "hindi": "शहतूत", "sub": "mulberry leaves", "color": "#65b062"},
+    {"name": "Cedar Grey", "hindi": "हरड़", "sub": "myrobalan", "color": "#868885"},
+    {"name": "Bark Brown", "hindi": "अर्जुन", "sub": "arjuna", "color": "#b69472"},
+    {"name": "Esstebio Indigo", "hindi": "नील", "sub": "indigo leaf", "color": "#3c58ac"}
+  ]},
+  {"type": "fact", "num": "02", "hindi": "जीवाणुरोधी", "title": "Marked antibacterial", "body": "On our product list, Olive Green is one of the extracts marked antibacterial.", "color": "#65b062"},
+  {"type": "end", "line1": "Green from leaves,", "line2": "ready for your dye bath.", "cta": "DM us for samples", "color": "#65b062"}
+ ]
+}
