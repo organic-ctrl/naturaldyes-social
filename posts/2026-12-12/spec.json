@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-12",
+ "seed": 1212,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rang Kahani", "hindi": "रतनजोत", "title": "Cuttak Blue", "sub": "Story Series · from alkanet root", "color": "#8a4fad"},
+  {"type": "craft", "name": "Alkanet root", "hindi": "रतनजोत", "place": "Onosma hispidum · root", "body": "The colour hides in the root of the alkanet plant, known in Hindi as ratanjot.", "color": "#8a4fad", "style": "dabu"},
+  {"type": "fact", "num": "01", "hindi": "जड़", "title": "Cultivated, then extracted", "body": "We use the root of cultivated alkanet and extract it by machine for steady, repeatable batches.", "color": "#8a4fad"},
+  {"type": "swatches", "title": "Cool tones, naturally", "hindi": "नीले और बैंगनी", "items": [
+    {"name": "Cuttak Blue", "hindi": "रतनजोत", "sub": "alkanet root", "color": "#8a4fad"},
+    {"name": "Esstebio Indigo", "hindi": "नील", "sub": "indigo plant", "color": "#3c58ac"},
+    {"name": "Wine Red 4001", "hindi": "लाख", "sub": "lac", "color": "#cb379d"},
+    {"name": "Cedar Grey", "hindi": "हरड़", "sub": "myrobalan", "color": "#868885"}
+  ]},
+  {"type": "quote", "hindi": "जड़ में छुपा बैंगनी रंग।", "english": "A violet hidden in a root.", "color": "#8a4fad"},
+  {"type": "steps", "title": "Two ways to use it", "hindi": "दो रूप", "steps": ["Cuttak Blue Extract: concentrated", "Made for commercial dyeing", "Cuttak Silver: the natural dye form", "Both from Onosma hispidum"], "color": "#6f3f8f"},
+  {"type": "end", "line1": "From a root,", "line2": "a deep violet-blue.", "cta": "Comment SHADE for the shade card", "color": "#8a4fad"}
+ ]
+}
