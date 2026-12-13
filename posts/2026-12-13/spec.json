@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-13",
+ "seed": 1313,
+ "slides": [
+  {"type": "ask", "hindi": "आपके सवाल", "text": "10 questions buyers ask us about natural dyes", "color": "#a8322d"},
+  {"type": "fact", "num": "Q1", "hindi": "स्रोत", "title": "Where does the colour come from?", "body": "Roots, bark, seeds, petals, peels, leaves and lac. 30% of our colours come from plant waste.", "color": "#abb45b"},
+  {"type": "swatches", "title": "Q2 · All plant-based?", "hindi": "पौधे और कीट", "items": [
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root · plant", "color": "#e42d30"},
+    {"name": "Olive Green", "sub": "mulberry leaves · plant", "color": "#65b062"},
+    {"name": "Wine Red 3001", "hindi": "लाख", "sub": "lac · insect, natural", "color": "#c11172"},
+    {"name": "Cochineal", "sub": "cochineal · insect, natural", "color": "#ef2789"}
+  ]},
+  {"type": "fact", "num": "Q3", "hindi": "फिटकरी", "title": "Do I need a mordant?", "body": "Most natural dyes need one to bond the colour to fibre. We supply 11, from alum to iron.", "color": "#868885"},
+  {"type": "steps", "title": "Quick answers", "hindi": "चूर्ण या अर्क?", "steps": ["Q4 Powder or extract? We make both", "Q5 Antibacterial? Some, e.g. Jaipur Pink", "Q6 Mill-scale? Extracts built for it", "Q7 Made where? Jaipur, Rajasthan"], "color": "#ce697c"},
+  {"type": "fact", "num": "Q8", "hindi": "रेशा", "title": "Which fibres work best?", "body": "Natural fibres: cotton, silk, wool and linen. Cotton takes colour better after a tannin step.", "color": "#cbc974"},
+  {"type": "craft", "name": "Sanganer", "hindi": "सांगानेर", "place": "Near Jaipur · Rajasthan", "body": "Q9 Is natural dyeing new? No. Printers here used plant colours for centuries. What's new is extracts made for mills.", "color": "#3c58ac", "style": "bagru"},
+  {"type": "quote", "hindi": "पक्का रंग?", "english": "Q10 Is it colourfast? It depends on fibre, mordant and recipe. Ask us before you scale.", "color": "#965555"},
+  {"type": "fact", "num": "+1", "hindi": "पानी", "title": "And the wastewater?", "body": "In tests, BOD fell from 318.4 with synthetic dyeing to 5.1 with natural. That means 80% lesser ETP cost.", "color": "#3e55ae"},
+  {"type": "end", "line1": "Ask us anything,", "line2": "naturally.", "cta": "Comment your question below", "color": "#a8322d"}
+ ]
+}

@@ -664,5 +664,70 @@
    "scale": 1.07,
    "density": 1.19
   }
+ },
+ "2026-12-13": {
+  "coarse_a": "keri:stripesTrue",
+  "combo": "keri:stripesTrue/lotus:91spadeTrue/mirror/dots/cream",
+  "sig": "7fd7cde59b46",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "keri",
+     "tip": [
+      0.746,
+      0.082
+     ],
+     "r": 0.232,
+     "fill": "stripes",
+     "pair": true,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "ellipse",
+        "r0": 0.202,
+        "r1": 0.46,
+        "w": 0.101,
+        "off": 0.5,
+        "hole": "vein"
+       }
+      ],
+      "centre": "dots",
+      "dots": 0
+     }
+    },
+    "B": {
+     "family": "lotus",
+     "petals": 9,
+     "span": 141.0,
+     "layers": 1,
+     "shape": "spade",
+     "cup": true,
+     "dots": true
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "lens",
+       "r0": 0.122,
+       "r1": 0.46,
+       "w": 0.13,
+       "off": 0.0,
+       "hole": "none"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    }
+   },
+   "layout": "mirror",
+   "border": "dots",
+   "paper": "cream",
+   "scale": 0.93,
+   "density": 1.09
+  }
  }
 }
