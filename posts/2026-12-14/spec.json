@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-14",
+ "seed": 1414,
+ "slides": [
+  {"type": "cover", "kicker": "सीखें · Learn", "hindi": "माजूफल", "title": "Gallnut", "sub": "Not actually a nut", "color": "#7a6a3e"},
+  {"type": "fact", "num": "01", "title": "A gall, not a nut", "body": "Oak galls form on Quercus infectoria when the tree reacts to a tiny wasp. They are packed with tannin.", "color": "#bbaf81"},
+  {"type": "swatches", "title": "Two grades, two jobs", "hindi": "दो ग्रेड, दो काम", "items": [
+    {"name": "Gallnut Dyeing G", "sub": "for colour", "color": "#bbaf81"},
+    {"name": "Gallnut Tannin G", "sub": "for the tannin step", "color": "#d3d299"}
+  ]},
+  {"type": "quote", "hindi": "टैनिन + लोहा", "english": "Tannin meets iron: soft greys, as old printers knew.", "color": "#868885"},
+  {"type": "end", "line1": "One oak gall,", "line2": "two grades.", "cta": "DM us for samples", "color": "#7a6a3e"}
+ ]
+}
