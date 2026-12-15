@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-15",
+ "seed": 1515,
+ "slides": [
+  {"type": "quote", "hindi": "धन्यवाद", "english": "Thank you for choosing natural this year.", "color": "#65b062"},
+  {"type": "swatches", "title": "Our year in colour", "hindi": "हमारा साल, हमारे रंग", "items": [
+    {"name": "Esstebio Indigo", "hindi": "नील", "sub": "indigo leaf", "color": "#3c58ac"},
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"},
+    {"name": "Wine Red 3001", "hindi": "लाख", "sub": "lac", "color": "#c11172"},
+    {"name": "Jaipur Pink", "sub": "sappan wood", "color": "#ce697c"},
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "marigold", "color": "#e8ec1f"},
+    {"name": "Olive Green", "sub": "mulberry leaf", "color": "#65b062"}
+  ]},
+  {"type": "fact", "num": "01", "title": "Colour from waste", "body": "30% of our colours come from plant waste: peels, petals, bark and lac waste water.", "hindi": "कचरे से रंग", "color": "#abb45b"},
+  {"type": "craft", "name": "Block print", "hindi": "छपाई", "place": "Jaipur · Rajasthan", "body": "Hand-printed cloth and plant colour have long belonged together here. Thank you for keeping it going.", "color": "#e42d30", "ground": "#efe3cc", "style": "bagru"},
+  {"type": "fact", "num": "02", "title": "Cleaner water", "body": "In wastewater tests, BOD fell from 318.4 with synthetic dyeing to 5.1 with natural dyeing.", "color": "#3c58ac"},
+  {"type": "steps", "title": "Your 2027 colour", "hindi": "नया साल, नए रंग", "steps": ["Pick a shade", "Ask us for samples", "Dye naturally, at scale"], "color": "#c11172"},
+  {"type": "end", "line1": "More colour, naturally,", "line2": "in 2027.", "cta": "Comment SHADE for the shade card", "color": "#65b062"}
+ ]
+}
