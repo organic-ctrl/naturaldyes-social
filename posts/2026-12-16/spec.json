@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-16",
+ "seed": 1616,
+ "slides": [
+  {
+   "type": "craft",
+   "name": "Bagru",
+   "hindi": "बगरू",
+   "place": "Near Jaipur · Rajasthan",
+   "body": "Hand-block prints in earth colours. The plants behind them are in our range.",
+   "color": "#efe3cc",
+   "ground": "#b8332f",
+   "style": "bagru"
+  },
+  {
+   "type": "fact",
+   "num": "01",
+   "title": "Mud as a resist",
+   "body": "Printers stamp a paste of clay and gum (dabu). Where it sits, the dye can't reach.",
+   "hindi": "दाबू",
+   "color": "#8a6a4a"
+  },
+  {
+   "type": "swatches",
+   "title": "The classic palette",
+   "items": [
+    {
+     "name": "Turkey Red RT",
+     "hindi": "मजीठ",
+     "sub": "madder root",
+     "color": "#e42d30"
+    },
+    {
+     "name": "Esstebio Indigo",
+     "hindi": "नील",
+     "sub": "indigo plant",
+     "color": "#3c58ac"
+    },
+    {
+     "name": "Cedar Yellow",
+     "hindi": "हरड़",
+     "sub": "myrobalan fruit",
+     "color": "#cbc974"
+    },
+    {
+     "name": "Cedar Grey",
+     "sub": "myrobalan fruit",
+     "color": "#868885"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "hindi": "मिट्टी और पौधों के रंग",
+   "english": "Colours of earth and plants, stamped by hand.",
+   "color": "#3c58ac"
+  },
+  {
+   "type": "fact",
+   "num": "02",
+   "title": "Harda comes first",
+   "body": "Cloth is often soaked in myrobalan before printing. Its tannin helps later colours hold.",
+   "hindi": "हरड़",
+   "color": "#cbc974"
+  },
+  {
+   "type": "craft",
+   "name": "Sanganer",
+   "hindi": "सांगानेर",
+   "place": "South of Jaipur",
+   "body": "Fine floral prints on a bright white ground.",
+   "color": "#3c58ac",
+   "ground": "#f4efe4",
+   "style": "bagru"
+  },
+  {
+   "type": "steps",
+   "title": "A block-print recipe",
+   "hindi": "नुस्खा",
+   "steps": [
+    "Soak cloth in myrobalan",
+    "Stamp the mordant or dabu",
+    "Dye in madder or indigo",
+    "Wash and sun-dry"
+   ],
+   "color": "#e42d30"
+  },
+  {
+   "type": "fact",
+   "num": "03",
+   "title": "Red from a root",
+   "body": "Our Turkey Red Extract RT comes from wild madder root, processed by hand.",
+   "hindi": "मजीठ",
+   "color": "#e42d30"
+  },
+  {
+   "type": "quote",
+   "hindi": "हाथ की छपाई",
+   "english": "Old craft, ready-to-use colour.",
+   "color": "#868885"
+  },
+  {
+   "type": "end",
+   "line1": "Print the old way,",
+   "line2": "colour the natural way.",
+   "cta": "Save this for your next batch",
+   "color": "#e42d30"
+  }
+ ]
+}
