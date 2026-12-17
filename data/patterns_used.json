@@ -925,5 +925,85 @@
    "scale": 0.84,
    "density": 0.89
   }
+ },
+ "2026-12-17": {
+  "coarse_a": "keri:dotsFalse",
+  "combo": "keri:dotsFalse/booti:3lensTrue:rosette:6roundveindots/scatter/scallop/gulabi",
+  "sig": "5fe7dec829ba",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "keri",
+     "tip": [
+      0.738,
+      0.051
+     ],
+     "r": 0.246,
+     "fill": "dots",
+     "pair": false,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 8,
+        "shape": "round",
+        "r0": 0.132,
+        "r1": 0.46,
+        "w": 0.093,
+        "off": 0.5,
+        "hole": "none"
+       }
+      ],
+      "centre": "dots",
+      "dots": 0
+     }
+    },
+    "B": {
+     "family": "booti",
+     "pairs": 3,
+     "leaf": "lens",
+     "angle": 43.1,
+     "sway": 0.023,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "round",
+        "r0": 0.177,
+        "r1": 0.46,
+        "w": 0.051,
+        "off": 0.5,
+        "hole": "vein"
+       }
+      ],
+      "centre": "dots",
+      "dots": 0
+     },
+     "buds": true
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 8,
+       "shape": "round",
+       "r0": 0.124,
+       "r1": 0.46,
+       "w": 0.084,
+       "off": 0.5,
+       "hole": "vein"
+      }
+     ],
+     "centre": "dot",
+     "dots": 0
+    }
+   },
+   "layout": "scatter",
+   "border": "scallop",
+   "paper": "gulabi",
+   "scale": 1.14,
+   "density": 0.94
+  }
  }
 }

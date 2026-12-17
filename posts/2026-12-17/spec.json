@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-17",
+ "seed": 1717,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rang Kahani", "hindi": "कोचीनियल", "title": "Cochineal", "sub": "Story Series · a red from a tiny insect", "color": "#ef2789"},
+  {"type": "fact", "num": "01", "title": "Not a plant at all", "body": "Cochineal is a tiny scale insect that lives on prickly-pear cactus. Natural, but not plant-based.", "hindi": "नागफनी", "color": "#ef2789"},
+  {"type": "quote", "hindi": "छोटा कीड़ा, गहरा लाल", "english": "A tiny insect, a deep red.", "color": "#c11172"},
+  {"type": "swatches", "title": "Our two insect reds", "items": [
+    {"name": "Cochineal Extract", "sub": "cochineal insect", "color": "#ef2789"},
+    {"name": "Wine Red 2001", "hindi": "लाख", "sub": "lac resin", "color": "#cf1794"},
+    {"name": "Wine Red 3001", "hindi": "लाख", "sub": "lac resin", "color": "#c11172"}
+  ]},
+  {"type": "end", "line1": "Natural red,", "line2": "not plant-based.", "cta": "Comment SAMPLE and we'll DM you", "color": "#ef2789"}
+ ]
+}
