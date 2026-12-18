@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-18",
+ "seed": 1818,
+ "slides": [
+  {"type": "ask", "hindi": "शगुन के रंग", "text": "Which festive colours grow on plants?", "color": "#d98a1f"},
+  {"type": "fact", "num": "01", "title": "Haldi yellow", "body": "Turmeric root has long given Indian cloth its sunny yellow. In our range: Jonquil Yellow.", "hindi": "हल्दी", "color": "#e0a21b"},
+  {"type": "swatches", "title": "Six festive plant colours", "items": [
+    {"name": "Jonquil Yellow", "hindi": "हल्दी", "sub": "turmeric", "color": "#e0a21b"},
+    {"name": "Heena Powder", "hindi": "मेहंदी", "sub": "henna", "color": "#a8643a"},
+    {"name": "Safflower", "hindi": "कुसुम", "sub": "kusum", "color": "#d9566b"},
+    {"name": "Wisdom Orange", "hindi": "पलाश", "sub": "flame of the forest", "color": "#e8892b"},
+    {"name": "Primrose Yellow", "hindi": "हरसिंगार", "sub": "night jasmine", "color": "#efb33a"},
+    {"name": "Barn Red", "hindi": "लाल चंदन", "sub": "red sandalwood", "color": "#9e2b2b"}
+  ]},
+  {"type": "quote", "hindi": "हर रस्म का एक रंग", "english": "Every ritual has its colour.", "color": "#9e2b2b"},
+  {"type": "craft", "name": "Tesu", "hindi": "टेसू", "place": "Palash · flame of the forest", "body": "Its orange blooms were the old colour of Holi. In our range: Wisdom Orange.", "color": "#f0d9b0", "ground": "#d9772a", "style": "bagru"},
+  {"type": "fact", "num": "02", "title": "Two colours, one petal", "body": "Kusum petals hold a yellow and a rosy red. Our natural dye range has it as Safflower.", "hindi": "कुसुम", "color": "#d9566b"},
+  {"type": "end", "line1": "Festive colour,", "line2": "grown, not made.", "cta": "DM us for samples", "color": "#d98a1f"}
+ ]
+}

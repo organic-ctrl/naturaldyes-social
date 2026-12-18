@@ -1005,5 +1005,60 @@
    "scale": 1.14,
    "density": 0.94
   }
+ },
+ "2026-12-18": {
+  "coarse_a": "rosette:5ellipseveindots",
+  "combo": "rosette:5ellipseveindots/lotus:52spadeTrue/ogee/mothda/sage",
+  "sig": "229a95eb97f5",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "ellipse",
+       "r0": 0.225,
+       "r1": 0.46,
+       "w": 0.103,
+       "off": 0.0,
+       "hole": "vein"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    },
+    "B": {
+     "family": "lotus",
+     "petals": 5,
+     "span": 177.7,
+     "layers": 2,
+     "shape": "spade",
+     "cup": true,
+     "dots": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "teardrop",
+       "r0": 0.139,
+       "r1": 0.46,
+       "w": 0.054,
+       "off": 0.5,
+       "hole": "vein"
+      }
+     ],
+     "centre": "dot",
+     "dots": 0
+    }
+   },
+   "layout": "ogee",
+   "border": "mothda",
+   "paper": "sage",
+   "scale": 1.08,
+   "density": 1.07
+  }
  }
 }
