@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-19",
+ "seed": 1919,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rajasthan craft", "hindi": "लहरिया", "title": "Bandhani & Leheriya", "sub": "Tie, dye, untie: the colours behind Rajasthan's tie-dye", "color": "#ce697c"},
+  {"type": "craft", "name": "Bandhani", "hindi": "बांधनी", "place": "Rajasthan · Gujarat", "body": "Cloth is pinched into tiny knots and tied with thread. Dye can't reach inside, so dots appear.", "color": "#f6e7c8", "ground": "#c11172", "style": "bagru"},
+  {"type": "fact", "num": "01", "title": "Light colour first", "body": "Many-coloured pieces are dyed light to dark: yellow first, then deeper shades, with more knots tied between baths.", "hindi": "पीला", "color": "#e8b81f"},
+  {"type": "steps", "title": "Tie. Dip. Dry. Open.", "hindi": "बांधो · रंगो · खोलो", "steps": ["Mordant the cloth first", "Tie the pattern tight with thread", "Dip, lightest shade first", "Dry, then untie the knots"], "color": "#9e2b2b"},
+  {"type": "craft", "name": "Leheriya", "hindi": "लहरिया", "place": "Rajasthan", "body": "Cloth is rolled corner to corner, tied at intervals and dyed. Opened up, it shows waves: lehar.", "color": "#f3e9d2", "ground": "#3c58ac", "style": "dabu"},
+  {"type": "fact", "num": "02", "title": "A monsoon tradition", "body": "Leheriya saris and turbans are worn in the rains, especially for Teej.", "hindi": "तीज", "color": "#65b062"},
+  {"type": "swatches", "title": "Our shades for tie-dye", "items": [
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "marigold", "color": "#e8ec1f"},
+    {"name": "Candy Orange Deep", "sub": "annatto", "color": "#f57818"},
+    {"name": "Jaipur Pink", "sub": "sappan wood", "color": "#ce697c"},
+    {"name": "Wine Red 3001", "hindi": "लाख", "sub": "lac", "color": "#c11172"},
+    {"name": "Esstebio Indigo", "hindi": "नील", "sub": "indigo", "color": "#3c58ac"},
+    {"name": "Olive Green", "hindi": "शहतूत", "sub": "mulberry leaves", "color": "#65b062"}
+  ]},
+  {"type": "quote", "hindi": "हर गाँठ एक बिंदु बनती है", "english": "Every knot becomes a dot.", "color": "#c11172"},
+  {"type": "fact", "num": "03", "title": "Every dip, the same shade", "body": "Our extracts are water soluble and consistent batch to batch, so each bath matches the last.", "hindi": "रंग", "color": "#3c58ac"},
+  {"type": "end", "line1": "Tie it, dye it,", "line2": "naturally.", "cta": "Comment SHADE for the shade card", "color": "#ce697c"}
+ ]
+}
