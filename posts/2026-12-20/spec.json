@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-20",
+ "seed": 2020,
+ "slides": [
+  {"type": "quote", "hindi": "नील, मजीठ और हरड़", "english": "Ajrakh: a cloth printed in plant colours, layer by layer.", "color": "#9e2b2b"},
+  {"type": "craft", "name": "Ajrakh", "hindi": "अजरख", "place": "Kutch · Barmer · Sindh", "body": "A resist block print made in many rounds of printing, dyeing and washing. Deep indigo, madder red, iron black.", "color": "#e9dcc0", "ground": "#1f3468", "style": "dabu"},
+  {"type": "steps", "title": "Layer by layer", "hindi": "परत दर परत", "steps": ["Soak the cloth in harda (myrobalan)", "Print black with an iron paste", "Resist, then dip in indigo", "Print alum, boil in madder for red"], "color": "#3c58ac"},
+  {"type": "swatches", "title": "Ajrakh colours, in our range", "items": [
+    {"name": "Esstebio Indigo Blue", "hindi": "नील", "sub": "indigo", "color": "#3c58ac"},
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"},
+    {"name": "Cedar Yellow Tannin", "hindi": "हरड़", "sub": "myrobalan", "color": "#d4d896"},
+    {"name": "Cedar Grey", "hindi": "हरड़", "sub": "myrobalan", "color": "#868885"}
+  ]},
+  {"type": "end", "line1": "Printed in layers,", "line2": "dyed by nature.", "cta": "Save this for your next batch", "color": "#9e2b2b"}
+ ]
+}
