@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-21",
+ "seed": 2121,
+ "slides": [
+  {"type": "craft", "name": "Kalamkari", "hindi": "कलमकारी", "place": "Srikalahasti · Machilipatnam", "body": "Kalam means pen. Cloth drawn and painted by hand, or block printed, in plant colours.", "color": "#efe3cc", "ground": "#9e2b2b", "style": "bagru"},
+  {"type": "fact", "num": "01", "title": "Two ways to make it", "body": "Srikalahasti artists draw freehand with a bamboo pen. Machilipatnam printers use carved wooden blocks.", "hindi": "कलम और ठप्पा", "color": "#5a3a28"},
+  {"type": "steps", "title": "From pen to colour", "hindi": "रंग की विधि", "steps": ["Soak the cloth in myrobalan and milk", "Draw outlines with an iron black", "Paint alum where red should come", "Boil in a red root bath, then add indigo"], "color": "#3c58ac"},
+  {"type": "quote", "hindi": "एक बर्तन, दो रंग", "english": "One red bath: alum gives red, iron gives black.", "color": "#e42d30"},
+  {"type": "swatches", "title": "The Kalamkari palette, in our range", "items": [
+    {"name": "Cedar Yellow Tannin", "hindi": "हरड़", "sub": "myrobalan", "color": "#d4d896"},
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"},
+    {"name": "Esstebio Indigo Blue", "hindi": "नील", "sub": "indigo", "color": "#3c58ac"},
+    {"name": "Cedar Yellow Dyeing", "hindi": "हरड़", "sub": "myrobalan", "color": "#cbc974"},
+    {"name": "Alum", "hindi": "फिटकरी", "sub": "aluminium sulphate", "color": "#e6dfcf"},
+    {"name": "Ferrous", "hindi": "लोहा", "sub": "iron mordant", "color": "#4a4340"}
+  ]},
+  {"type": "fact", "num": "02", "title": "Green without a green dye", "body": "Yellow painted over indigo blue turns green. Two plant colours, one new shade.", "hindi": "पीला + नीला", "color": "#65b062"},
+  {"type": "end", "line1": "Drawn with a pen,", "line2": "coloured by plants.", "cta": "DM us for samples", "color": "#9e2b2b"}
+ ]
+}

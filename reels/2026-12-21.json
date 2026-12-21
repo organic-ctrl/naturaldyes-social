@@ -1,0 +1,7 @@
+{"style": "blockprint", "date": "2026-12-21", "ground": "#efe3cc", "text_hindi": "लाल के पाँच रूप", "text": "FIVE REDS, FIVE SOURCES", "cols": 4, "seed": 2123,
+ "rows": [{"name": "Turkey Red RT · madder root", "color": "#e42d30"},
+          {"name": "Jaipur Pink · sappan wood", "color": "#ce697c"},
+          {"name": "Wine Red 3001 · lac", "color": "#c11172"},
+          {"name": "Cochineal · insect", "color": "#ef2789"},
+          {"name": "Nut Brown · areca nut", "color": "#965555"}],
+ "end": {"line1": "Root, wood, resin,", "line2": "insect and nut.", "cta": "Comment SHADE for the shade card"}}
