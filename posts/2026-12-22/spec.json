@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-22",
+ "seed": 2222,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rang Kahani", "hindi": "मेहंदी", "title": "Heena Powder", "sub": "Henna leaves · Lawsonia inermis", "color": "#b5542a"},
+  {"type": "fact", "num": "01", "title": "Colour hidden in a leaf", "body": "Henna leaves look green. Dried and powdered, they release lawsone, an orange-red colour molecule.", "hindi": "पत्ती", "color": "#6f7a3a"},
+  {"type": "craft", "name": "Mehndi", "hindi": "मेहंदी", "place": "Sojat · Rajasthan", "body": "Sojat in Pali district is famed for its henna, grown for wedding hands and festivals like Teej.", "color": "#efe3cc", "ground": "#a4482a", "style": "dabu"},
+  {"type": "quote", "hindi": "मेहंदी रंग लाती है", "english": "Henna always brings out its colour.", "color": "#b5542a"},
+  {"type": "fact", "num": "02", "title": "It loves protein", "body": "Lawsone bonds to protein. That's why it stains hands and hair, and dyes wool and silk so well.", "hindi": "ऊन और रेशम", "color": "#9a4a2a"},
+  {"type": "steps", "title": "Henna on cloth", "hindi": "कपड़े पर मेहंदी", "steps": ["Soak the powder in warm water", "Simmer gently to release the colour", "Add pre-mordanted wool or silk", "Rinse and dry in the shade"], "color": "#7a5a2a"},
+  {"type": "swatches", "title": "Henna's warm neighbours in our range", "items": [
+    {"name": "Heena Powder", "hindi": "मेहंदी", "sub": "henna leaves", "color": "#b5542a"},
+    {"name": "Jonquil Yellow", "hindi": "हल्दी", "sub": "turmeric", "color": "#e4b11f"},
+    {"name": "Safflower", "hindi": "कुसुम", "sub": "kusum", "color": "#e06a3a"},
+    {"name": "Wisdom Orange", "hindi": "पलाश", "sub": "palash", "color": "#e08a2a"},
+    {"name": "Kamala", "sub": "kamala tree", "color": "#d4682a"},
+    {"name": "Crafty Brown", "hindi": "अखरोट", "sub": "walnut skin", "color": "#5a3d2b"}
+  ]},
+  {"type": "fact", "num": "03", "title": "One leaf, many browns", "body": "Alum keeps henna a warm orange-tan. Iron saddens it to olive and deep brown.", "hindi": "फिटकरी और लोहा", "color": "#5d5a3a"},
+  {"type": "quote", "hindi": "हाथों से धागे तक", "english": "From wedding hands to woven thread.", "color": "#a4482a"},
+  {"type": "end", "line1": "Grown for weddings,", "line2": "ready for your dye bath.", "cta": "Have you dyed with henna?", "color": "#a4482a"}
+ ]
+}

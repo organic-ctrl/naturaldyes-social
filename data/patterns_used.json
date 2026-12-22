@@ -1274,5 +1274,60 @@
    "scale": 0.89,
    "density": 0.88
   }
+ },
+ "2026-12-22": {
+  "coarse_a": "lotus:92teardropTrue",
+  "combo": "lotus:92teardropTrue/rosette:6lensinnerring/mirror/kangura/gulabi",
+  "sig": "93ceb0e692da",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "lotus",
+     "petals": 9,
+     "span": 132.2,
+     "layers": 2,
+     "shape": "teardrop",
+     "cup": true,
+     "dots": false
+    },
+    "B": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 6,
+       "shape": "lens",
+       "r0": 0.139,
+       "r1": 0.46,
+       "w": 0.08,
+       "off": 0.5,
+       "hole": "inner"
+      }
+     ],
+     "centre": "ring",
+     "dots": 16
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "teardrop",
+       "r0": 0.159,
+       "r1": 0.46,
+       "w": 0.079,
+       "off": 0.0,
+       "hole": "none"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    }
+   },
+   "layout": "mirror",
+   "border": "kangura",
+   "paper": "gulabi",
+   "scale": 0.84,
+   "density": 1.01
+  }
  }
 }
