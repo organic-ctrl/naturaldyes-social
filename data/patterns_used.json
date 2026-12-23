@@ -1329,5 +1329,67 @@
    "scale": 0.84,
    "density": 1.01
   }
+ },
+ "2026-12-23": {
+  "coarse_a": "geometric:nested82",
+  "combo": "geometric:nested82/booti:1lensTrue:rosette:8ellipseveinring/diagonal/scallop/sage",
+  "sig": "5cb0ab7c7249",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "geometric",
+     "kind": "nested",
+     "n": 8,
+     "inner": 0.37,
+     "rings": 2,
+     "spokes": 8
+    },
+    "B": {
+     "family": "booti",
+     "pairs": 1,
+     "leaf": "lens",
+     "angle": 53.2,
+     "sway": -0.052,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 8,
+        "shape": "ellipse",
+        "r0": 0.122,
+        "r1": 0.46,
+        "w": 0.053,
+        "off": 0.5,
+        "hole": "vein"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     },
+     "buds": true
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "lens",
+       "r0": 0.198,
+       "r1": 0.46,
+       "w": 0.099,
+       "off": 0.5,
+       "hole": "none"
+      }
+     ],
+     "centre": "star",
+     "dots": 0
+    }
+   },
+   "layout": "diagonal",
+   "border": "scallop",
+   "paper": "sage",
+   "scale": 1.07,
+   "density": 1.24
+  }
  }
 }

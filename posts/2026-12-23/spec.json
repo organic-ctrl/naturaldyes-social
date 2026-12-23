@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-23",
+ "seed": 2323,
+ "slides": [
+  {"type": "ask", "hindi": "होली का पहला रंग?", "text": "Which tree gave Holi its first colour?", "color": "#e08a2a"},
+  {"type": "fact", "num": "01", "title": "Flame of the forest", "body": "Each spring, palash (Butea monosperma) blooms bright orange on bare branches. Its flowers are called tesu.", "hindi": "पलाश", "color": "#d4682a"},
+  {"type": "steps", "title": "Tesu colour, the old way", "hindi": "टेसू का रंग", "steps": ["Gather the fallen tesu flowers", "Dry them in the shade", "Soak overnight, then simmer", "Strain the golden-orange water"], "color": "#c46a1e"},
+  {"type": "quote", "hindi": "टेसू के फूल, होली के रंग", "english": "Tesu flowers, the colours of Holi.", "color": "#e08a2a"},
+  {"type": "end", "line1": "From palash blooms", "line2": "to your dye bath.", "cta": "DM us for samples", "color": "#b5542a"}
+ ]
+}
