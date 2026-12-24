@@ -1391,5 +1391,69 @@
    "scale": 1.07,
    "density": 1.24
   }
+ },
+ "2026-12-24": {
+  "coarse_a": "lotus:51lensTrue",
+  "combo": "lotus:51lensTrue/rosette:6roundnone|6ellipseinnerdot/mirror/kangura/kraft",
+  "sig": "75740252192a",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "lotus",
+     "petals": 5,
+     "span": 166.7,
+     "layers": 1,
+     "shape": "lens",
+     "cup": true,
+     "dots": false
+    },
+    "B": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 6,
+       "shape": "round",
+       "r0": 0.125,
+       "r1": 0.46,
+       "w": 0.112,
+       "off": 0.0,
+       "hole": "none"
+      },
+      {
+       "n": 6,
+       "shape": "ellipse",
+       "r0": 0.111,
+       "r1": 0.313,
+       "w": 0.05,
+       "off": 0.0,
+       "hole": "inner"
+      }
+     ],
+     "centre": "dot",
+     "dots": 16
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "lens",
+       "r0": 0.169,
+       "r1": 0.46,
+       "w": 0.074,
+       "off": 0.5,
+       "hole": "inner"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    }
+   },
+   "layout": "mirror",
+   "border": "kangura",
+   "paper": "kraft",
+   "scale": 0.82,
+   "density": 1.06
+  }
  }
 }

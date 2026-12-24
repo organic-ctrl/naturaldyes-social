@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-24",
+ "seed": 2424,
+ "slides": [
+  {"type": "cover", "kicker": "रंग पाठ · Rang Paath", "hindi": "कुसुम", "title": "Safflower", "sub": "Kusum petals · Carthamus tinctorius", "color": "#c8323f"},
+  {"type": "fact", "num": "01", "title": "Two colours in one petal", "body": "Kusum petals hold a yellow that dissolves in plain water, and a rarer red, carthamin, that needs alkali to come out.", "hindi": "पीला और लाल", "color": "#d9a21b"},
+  {"type": "craft", "name": "Kusum", "hindi": "कुसुम", "place": "Egypt · India · Japan", "body": "Grown for oil and for its petals, kusum has coloured cloth for thousands of years, from ancient Egypt to India and Japan.", "color": "#efe3cc", "ground": "#b8323c", "style": "bagru"},
+  {"type": "steps", "title": "Two colours, two baths", "hindi": "दो रंग, दो विधि", "steps": ["Wash the petals in plain water", "Keep that yellow water for a yellow bath", "Steep the washed petals in alkaline water", "Add a little acid, then dip the cloth"], "color": "#a8322d"},
+  {"type": "fact", "num": "02", "title": "From blush to scarlet", "body": "One dip gives a soft pink. Dip again and again for deep rose and scarlet.", "hindi": "गुलाबी से लाल", "color": "#d8455e"},
+  {"type": "swatches", "title": "Colours from flowers, in our range", "items": [
+    {"name": "Safflower", "hindi": "कुसुम", "sub": "kusum petals", "color": "#e06a3a"},
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "marigold petals", "color": "#e8ec1f"},
+    {"name": "Primrose Yellow", "hindi": "हरसिंगार", "sub": "night jasmine", "color": "#f0b93a"},
+    {"name": "Wisdom Orange", "hindi": "पलाश", "sub": "palash flowers", "color": "#e08a2a"}
+  ]},
+  {"type": "end", "line1": "One humble flower,", "line2": "two colours to dye with.", "cta": "Comment SAMPLE and we'll DM you", "color": "#a8322d"}
+ ]
+}
