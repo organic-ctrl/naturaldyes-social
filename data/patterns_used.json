@@ -1455,5 +1455,77 @@
    "scale": 0.82,
    "density": 1.06
   }
+ },
+ "2026-12-25": {
+  "coarse_a": "rosette:10roundveinstar",
+  "combo": "rosette:10roundveinstar/keri:dotsFalse/halfdrop/mothda/gulabi",
+  "sig": "a2039831c892",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 10,
+       "shape": "round",
+       "r0": 0.145,
+       "r1": 0.46,
+       "w": 0.121,
+       "off": 0.5,
+       "hole": "vein"
+      }
+     ],
+     "centre": "star",
+     "dots": 16
+    },
+    "B": {
+     "family": "keri",
+     "tip": [
+      0.856,
+      0.15
+     ],
+     "r": 0.254,
+     "fill": "dots",
+     "pair": false,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 5,
+        "shape": "spade",
+        "r0": 0.154,
+        "r1": 0.46,
+        "w": 0.099,
+        "off": 0.0,
+        "hole": "inner"
+       }
+      ],
+      "centre": "dot",
+      "dots": 0
+     }
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 8,
+       "shape": "spade",
+       "r0": 0.157,
+       "r1": 0.46,
+       "w": 0.063,
+       "off": 0.5,
+       "hole": "none"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    }
+   },
+   "layout": "halfdrop",
+   "border": "mothda",
+   "paper": "gulabi",
+   "scale": 0.86,
+   "density": 0.91
+  }
  }
 }

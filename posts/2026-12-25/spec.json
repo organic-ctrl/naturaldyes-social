@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-25",
+ "seed": 2525,
+ "slides": [
+  {"type": "quote", "hindi": "लाल और हरा", "english": "Christmas red and green, grown from roots, wood and leaves.", "color": "#b5302c"},
+  {"type": "fact", "num": "01", "title": "Red from a root", "body": "Madder root has dyed cloth red for thousands of years, from Indian chintz to Europe's Turkey red.", "hindi": "मजीठ", "color": "#e42d30"},
+  {"type": "craft", "name": "Lal Chandan", "hindi": "लाल चंदन", "place": "Red sandalwood · heartwood", "body": "The deep red heartwood of red sandalwood gives wine-reds and warm browns. In our range as Barn Red.", "color": "#efe3cc", "ground": "#8b2e2a", "style": "bagru"},
+  {"type": "fact", "num": "02", "title": "Pink-red from wood", "body": "Sappan wood gives a rosy red. Our Jaipur Pink is made from it, and is marked antibacterial.", "color": "#ce697c"},
+  {"type": "swatches", "title": "Our reds, from plants", "items": [
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"},
+    {"name": "Barn Red", "hindi": "लाल चंदन", "sub": "red sandalwood", "color": "#8b2e2a"},
+    {"name": "Jaipur Pink", "sub": "sappan wood", "color": "#ce697c"}
+  ]},
+  {"type": "fact", "num": "03", "title": "Leaves rarely dye green", "body": "Chlorophyll washes and fades out of cloth. Most lasting natural greens are made in two steps.", "hindi": "पत्ती", "color": "#4f7a3a"},
+  {"type": "steps", "title": "Yellow + blue = green", "hindi": "पीला + नील = हरा", "steps": ["Dye the cloth yellow first", "Rinse and let it dry", "Dip it in the indigo vat", "Air it: the yellow turns green"], "color": "#3c58ac"},
+  {"type": "fact", "num": "04", "title": "Green from mulberry", "body": "Our Olive Green Extract is made from mulberry leaves, and is marked antibacterial.", "hindi": "शहतूत", "color": "#65b062"},
+  {"type": "swatches", "title": "For your greens", "items": [
+    {"name": "Olive Green", "hindi": "शहतूत", "sub": "mulberry leaves", "color": "#65b062"},
+    {"name": "Cedar Yellow", "hindi": "हरड़", "sub": "myrobalan · yellow base", "color": "#cbc974"},
+    {"name": "Esstebio Indigo", "hindi": "नील", "sub": "indigo · the blue dip", "color": "#3c58ac"}
+  ]},
+  {"type": "end", "line1": "Red and green this Christmas,", "line2": "grown, not made.", "cta": "Comment SHADE for the shade card", "color": "#b5302c"}
+ ]
+}
