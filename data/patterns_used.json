@@ -1527,5 +1527,68 @@
    "scale": 0.86,
    "density": 0.91
   }
+ },
+ "2026-12-26": {
+  "coarse_a": "booti:2teardropTrue:rosette:5spadenonedots",
+  "combo": "booti:2teardropTrue:rosette:5spadenonedots/lotus:91spadeTrue/scatter/motifrow/haldi",
+  "sig": "866c7bc8b64c",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "booti",
+     "pairs": 2,
+     "leaf": "teardrop",
+     "angle": 59.7,
+     "sway": -0.067,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 5,
+        "shape": "spade",
+        "r0": 0.19,
+        "r1": 0.46,
+        "w": 0.099,
+        "off": 0.5,
+        "hole": "none"
+       }
+      ],
+      "centre": "dots",
+      "dots": 0
+     },
+     "buds": true
+    },
+    "B": {
+     "family": "lotus",
+     "petals": 9,
+     "span": 151.0,
+     "layers": 1,
+     "shape": "spade",
+     "cup": true,
+     "dots": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "teardrop",
+       "r0": 0.128,
+       "r1": 0.46,
+       "w": 0.053,
+       "off": 0.0,
+       "hole": "vein"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    }
+   },
+   "layout": "scatter",
+   "border": "motifrow",
+   "paper": "haldi",
+   "scale": 0.98,
+   "density": 1.21
+  }
  }
 }

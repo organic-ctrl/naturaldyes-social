@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-26",
+ "seed": 2626,
+ "slides": [
+  {
+   "type": "craft",
+   "name": "Kattha",
+   "hindi": "कत्था",
+   "place": "Khair tree · Acacia catechu",
+   "body": "The brown paste in every paan is kattha, from the khair tree. It colours cloth as well as lips.",
+   "color": "#efe3cc",
+   "ground": "#7a4630",
+   "style": "bagru"
+  },
+  {
+   "type": "fact",
+   "num": "01",
+   "title": "One paan, two browns",
+   "body": "Kattha from the khair tree, and supari, the areca nut. Both carry 'catechu' in their Latin names.",
+   "hindi": "कत्था और सुपारी",
+   "color": "#be775a"
+  },
+  {
+   "type": "swatches",
+   "title": "Paan browns & their cousins",
+   "items": [
+    {
+     "name": "Michigan Brown",
+     "hindi": "कत्था",
+     "sub": "black catechu · hand-processed",
+     "color": "#be775a"
+    },
+    {
+     "name": "Nut Brown",
+     "hindi": "सुपारी",
+     "sub": "areca nut · from waste",
+     "color": "#965555"
+    },
+    {
+     "name": "Garnet Brown",
+     "hindi": "बबूल",
+     "sub": "acacia bark · from waste",
+     "color": "#ac856c"
+    },
+    {
+     "name": "Bark Brown",
+     "hindi": "अर्जुन",
+     "sub": "arjuna tree",
+     "color": "#b69472"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "num": "02",
+   "title": "Nets, sails, cotton",
+   "body": "Cutch, the trade name for kattha, has long tanned fishing nets and sails, and dyed cotton warm browns.",
+   "hindi": "खैर",
+   "color": "#7a4630"
+  },
+  {
+   "type": "end",
+   "line1": "From the paan box",
+   "line2": "to the dye house.",
+   "cta": "DM us for samples",
+   "color": "#965555"
+  }
+ ]
+}
