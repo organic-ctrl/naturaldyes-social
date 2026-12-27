@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-27",
+ "seed": 2727,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rang Kahani", "hindi": "हल्दी", "title": "Jonquil Yellow", "sub": "Turmeric root · Curcuma longa", "color": "#d9a021"},
+  {"type": "quote", "hindi": "हल्दी का रंग, शगुन का रंग", "english": "Turmeric yellow, the colour of good beginnings.", "color": "#b8442c"},
+  {"type": "fact", "num": "01", "title": "Colour in the root", "body": "The yellow is curcumin, held in the turmeric root. Dried and ground, it dyes cotton, silk and wool.", "hindi": "जड़", "color": "#d9a021"},
+  {"type": "craft", "name": "Haldi day", "hindi": "हल्दी की रस्म", "place": "Before an Indian wedding", "body": "Turmeric paste for the couple, yellow clothes for the family. The colour of the day comes from one root.", "color": "#f3d27a", "ground": "#c98f1c", "style": "bagru"},
+  {"type": "swatches", "title": "Turmeric & its yellow cousins", "items": [
+    {"name": "Jonquil Yellow", "hindi": "हल्दी", "sub": "turmeric root", "color": "#d9a021"},
+    {"name": "Sun Yellow", "hindi": "गेंदा", "sub": "marigold petals · from waste", "color": "#e8ec1f"},
+    {"name": "Onion Peel Bright", "hindi": "प्याज़ का छिलका", "sub": "onion skin · from waste", "color": "#f0cd09"},
+    {"name": "Apsara Yellow", "sub": "Himalayan rhubarb stem", "color": "#cead5b"}
+  ]},
+  {"type": "fact", "num": "02", "title": "Add lime, get red", "body": "Curcumin turns red-orange in alkali. Haldi with lime (chuna) is how traditional kumkum gets its red.", "hindi": "चूना", "color": "#b8442c"},
+  {"type": "end", "line1": "From the haldi bowl", "line2": "to the dye house.", "cta": "Comment SHADE for the shade card", "color": "#c98f1c"}
+ ]
+}

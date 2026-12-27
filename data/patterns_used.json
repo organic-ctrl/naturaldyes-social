@@ -1590,5 +1590,84 @@
    "scale": 0.98,
    "density": 1.21
   }
+ },
+ "2026-12-27": {
+  "coarse_a": "rosette:4roundvein|4roundnonedots",
+  "combo": "rosette:4roundvein|4roundnonedots/booti:1teardropFalse:rosette:8lensnonering/alternate/kangura/khadi",
+  "sig": "1dde268c3b46",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "round",
+       "r0": 0.184,
+       "r1": 0.46,
+       "w": 0.062,
+       "off": 0.0,
+       "hole": "vein"
+      },
+      {
+       "n": 4,
+       "shape": "round",
+       "r0": 0.125,
+       "r1": 0.313,
+       "w": 0.081,
+       "off": 0.0,
+       "hole": "none"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    },
+    "B": {
+     "family": "booti",
+     "pairs": 1,
+     "leaf": "teardrop",
+     "angle": 37.6,
+     "sway": -0.027,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 8,
+        "shape": "lens",
+        "r0": 0.148,
+        "r1": 0.46,
+        "w": 0.129,
+        "off": 0.5,
+        "hole": "none"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     },
+     "buds": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 4,
+       "shape": "lens",
+       "r0": 0.166,
+       "r1": 0.46,
+       "w": 0.106,
+       "off": 0.5,
+       "hole": "vein"
+      }
+     ],
+     "centre": "star",
+     "dots": 0
+    }
+   },
+   "layout": "alternate",
+   "border": "kangura",
+   "paper": "khadi",
+   "scale": 0.92,
+   "density": 0.99
+  }
  }
 }
