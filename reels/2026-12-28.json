@@ -1,0 +1,7 @@
+{"style": "blockprint", "date": "2026-12-28", "ground": "#efe3cc", "text_hindi": "पेड़ों के रंग", "text": "FIVE TREES, FIVE COLOURS", "cols": 4, "seed": 2830,
+ "rows": [{"name": "Bark Brown · arjuna bark", "color": "#b69472"},
+          {"name": "Garnet Brown · acacia bark", "color": "#ac856c"},
+          {"name": "Cedar Grey · myrobalan fruit", "color": "#868885"},
+          {"name": "Jaipur Pink · sappan wood", "color": "#ce697c"},
+          {"name": "Wisdom Orange · palash flowers", "color": "#e08a2a"}],
+ "end": {"line1": "Bark, fruit, wood", "line2": "and flower.", "cta": "DM us for samples"}}

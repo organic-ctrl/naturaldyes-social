@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-28",
+ "seed": 2828,
+ "slides": [
+  {
+   "type": "ask",
+   "hindi": "रात का फूल, सुबह का रंग?",
+   "text": "Which flower blooms at night and dyes cloth gold?",
+   "color": "#e8a23a"
+  },
+  {
+   "type": "fact",
+   "num": "01",
+   "title": "Harsingar, the night jasmine",
+   "body": "Nyctanthes arbor-tristis opens its white flowers after dark and drops them by sunrise.",
+   "hindi": "हरसिंगार",
+   "color": "#efb33a"
+  },
+  {
+   "type": "quote",
+   "hindi": "रात में खिले, सुबह बिखरे",
+   "english": "Blooms at night, falls at dawn.",
+   "color": "#b8442c"
+  },
+  {
+   "type": "craft",
+   "name": "Parijat",
+   "hindi": "पारिजात",
+   "place": "Gardens and temple courtyards of India",
+   "body": "Its flowers are gathered from the ground at dawn, never picked from the tree.",
+   "color": "#f3d27a",
+   "ground": "#c47a1e",
+   "style": "bagru"
+  },
+  {
+   "type": "fact",
+   "num": "02",
+   "title": "Colour in the orange tube",
+   "body": "The petals are white. The gold sits in each flower's bright orange tube, dried for dyeing.",
+   "hindi": "डंठल",
+   "color": "#e8892b"
+  },
+  {
+   "type": "steps",
+   "title": "From fallen flower to cloth",
+   "hindi": "नुस्खा",
+   "steps": [
+    "Gather fallen flowers at dawn",
+    "Pluck and dry the orange tubes",
+    "Simmer them into a dye bath",
+    "Dip alum-treated cloth"
+   ],
+   "color": "#c47a1e"
+  },
+  {
+   "type": "swatches",
+   "title": "Flower golds in our range",
+   "items": [
+    {
+     "name": "Primrose Yellow",
+     "hindi": "हरसिंगार",
+     "sub": "night jasmine",
+     "color": "#efb33a"
+    },
+    {
+     "name": "Safflower",
+     "hindi": "कुसुम",
+     "sub": "kusum petals",
+     "color": "#e0b23c"
+    },
+    {
+     "name": "Wisdom Orange",
+     "hindi": "पलाश",
+     "sub": "palash flowers",
+     "color": "#e08a2a"
+    },
+    {
+     "name": "Sun Yellow",
+     "hindi": "गेंदा",
+     "sub": "marigold petals · from waste",
+     "color": "#e8ec1f"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "num": "03",
+   "title": "A cousin of saffron's colour",
+   "body": "Its orange is close to saffron's, and it has long been used to dye silk a saffron-gold.",
+   "hindi": "केसरिया",
+   "color": "#d9861f"
+  },
+  {
+   "type": "quote",
+   "hindi": "गिरे फूल, सुनहरा रंग",
+   "english": "Fallen flowers, golden colour.",
+   "color": "#8a5a1e"
+  },
+  {
+   "type": "end",
+   "line1": "Gathered at dawn,",
+   "line2": "ready for your dye house.",
+   "cta": "DM us for samples",
+   "color": "#c47a1e"
+  }
+ ]
+}

@@ -1669,5 +1669,78 @@
    "scale": 0.92,
    "density": 0.99
   }
+ },
+ "2026-12-28": {
+  "coarse_a": "lotus:51teardropFalse",
+  "combo": "lotus:51teardropFalse/rosette:12heartnone|10spadenone|12lensveinring/halfdrop/dots/kraft",
+  "sig": "6cd878d2a34e",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "lotus",
+     "petals": 5,
+     "span": 184.4,
+     "layers": 1,
+     "shape": "teardrop",
+     "cup": false,
+     "dots": true
+    },
+    "B": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 12,
+       "shape": "heart",
+       "r0": 0.203,
+       "r1": 0.46,
+       "w": 0.07,
+       "off": 0.5,
+       "hole": "none"
+      },
+      {
+       "n": 10,
+       "shape": "spade",
+       "r0": 0.087,
+       "r1": 0.313,
+       "w": 0.088,
+       "off": 0.5,
+       "hole": "none"
+      },
+      {
+       "n": 12,
+       "shape": "lens",
+       "r0": 0.053,
+       "r1": 0.166,
+       "w": 0.054,
+       "off": 0.5,
+       "hole": "vein"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "spade",
+       "r0": 0.19,
+       "r1": 0.46,
+       "w": 0.106,
+       "off": 0.0,
+       "hole": "inner"
+      }
+     ],
+     "centre": "star",
+     "dots": 0
+    }
+   },
+   "layout": "halfdrop",
+   "border": "dots",
+   "paper": "kraft",
+   "scale": 1.16,
+   "density": 1.0
+  }
  }
 }
