@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-29",
+ "seed": 2929,
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "रंग पाठशाला · Rang Pathshala",
+   "hindi": "प्याज़ का छिलका",
+   "title": "Onion Peel",
+   "sub": "Kitchen waste that dyes cloth gold",
+   "color": "#f0cd09"
+  },
+  {
+   "type": "fact",
+   "num": "01",
+   "title": "Thrown away, full of colour",
+   "body": "Dry onion skins hold yellow flavonoids such as quercetin. Most kitchens throw them out.",
+   "hindi": "छिलका",
+   "color": "#d9a514"
+  },
+  {
+   "type": "steps",
+   "title": "From kitchen bin to cloth",
+   "hindi": "विधि",
+   "steps": [
+    "Collect the dry outer skins",
+    "Simmer into a golden bath",
+    "Dip alum-treated cloth",
+    "Add iron for olive and brown"
+   ],
+   "color": "#b07a1c"
+  },
+  {
+   "type": "swatches",
+   "title": "Waste golds in our range",
+   "items": [
+    {
+     "name": "Onion Peel",
+     "hindi": "प्याज़",
+     "sub": "onion skin · waste",
+     "color": "#e4e12d"
+    },
+    {
+     "name": "Onion Peel Bright",
+     "hindi": "प्याज़",
+     "sub": "brighter grade · waste",
+     "color": "#f0cd09"
+    },
+    {
+     "name": "Mallow Gold",
+     "hindi": "अनार",
+     "sub": "pomegranate rind",
+     "color": "#abb45b"
+    },
+    {
+     "name": "Sun Yellow",
+     "hindi": "गेंदा",
+     "sub": "marigold petals",
+     "color": "#e8ec1f"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "From the kitchen bin,",
+   "line2": "to your dye house.",
+   "cta": "Save this for your next batch",
+   "color": "#b07a1c"
+  }
+ ]
+}

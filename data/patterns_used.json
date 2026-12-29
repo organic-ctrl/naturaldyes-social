@@ -1742,5 +1742,69 @@
    "scale": 1.16,
    "density": 1.0
   }
+ },
+ "2026-12-29": {
+  "coarse_a": "keri:dotsTrue",
+  "combo": "keri:dotsTrue/geometric:nested83/ogee/scallop/gulabi",
+  "sig": "8eba8446f8c6",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "keri",
+     "tip": [
+      0.782,
+      0.125
+     ],
+     "r": 0.224,
+     "fill": "dots",
+     "pair": true,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 5,
+        "shape": "round",
+        "r0": 0.15,
+        "r1": 0.46,
+        "w": 0.109,
+        "off": 0.0,
+        "hole": "none"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     }
+    },
+    "B": {
+     "family": "geometric",
+     "kind": "nested",
+     "n": 8,
+     "inner": 0.5,
+     "rings": 3,
+     "spokes": 12
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 8,
+       "shape": "teardrop",
+       "r0": 0.142,
+       "r1": 0.46,
+       "w": 0.126,
+       "off": 0.0,
+       "hole": "vein"
+      }
+     ],
+     "centre": "star",
+     "dots": 0
+    }
+   },
+   "layout": "ogee",
+   "border": "scallop",
+   "paper": "gulabi",
+   "scale": 1.08,
+   "density": 1.11
+  }
  }
 }
