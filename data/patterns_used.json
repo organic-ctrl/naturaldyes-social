@@ -1806,5 +1806,85 @@
    "scale": 1.08,
    "density": 1.11
   }
+ },
+ "2026-12-30": {
+  "coarse_a": "booti:2lensTrue:rosette:6heartnonedot",
+  "combo": "booti:2lensTrue:rosette:6heartnonedot/keri:rosetteFalse/grid/dots/kraft",
+  "sig": "23de62be9538",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "booti",
+     "pairs": 2,
+     "leaf": "lens",
+     "angle": 66.8,
+     "sway": 0.006,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "heart",
+        "r0": 0.195,
+        "r1": 0.46,
+        "w": 0.075,
+        "off": 0.0,
+        "hole": "none"
+       }
+      ],
+      "centre": "dot",
+      "dots": 0
+     },
+     "buds": true
+    },
+    "B": {
+     "family": "keri",
+     "tip": [
+      0.855,
+      0.109
+     ],
+     "r": 0.252,
+     "fill": "rosette",
+     "pair": false,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "teardrop",
+        "r0": 0.224,
+        "r1": 0.46,
+        "w": 0.077,
+        "off": 0.5,
+        "hole": "none"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     }
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 8,
+       "shape": "ellipse",
+       "r0": 0.177,
+       "r1": 0.46,
+       "w": 0.107,
+       "off": 0.0,
+       "hole": "vein"
+      }
+     ],
+     "centre": "star",
+     "dots": 0
+    }
+   },
+   "layout": "grid",
+   "border": "dots",
+   "paper": "kraft",
+   "scale": 1.12,
+   "density": 1.11
+  }
  }
 }

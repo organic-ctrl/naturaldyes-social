@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-30",
+ "seed": 3030,
+ "slides": [
+  {"type": "quote", "hindi": "फल पर लाल धूल, रेशम पर सुनहरा रंग", "english": "Red dust on the fruit. Gold on the silk.", "color": "#b8541f"},
+  {"type": "fact", "num": "01", "title": "Meet the kamala tree", "body": "Mallotus philippensis grows wild across India's forests. Its small round fruits wear a coat of red dust.", "hindi": "कमला", "color": "#d4682a"},
+  {"type": "craft", "name": "Kamala", "hindi": "कमला", "place": "Forest dye · India", "body": "The dye is the powder itself: tiny red glands and hairs on the fruit.", "color": "#d4682a", "ground": "#f1e2c6"},
+  {"type": "swatches", "title": "Forest oranges in our range", "items": [
+    {"name": "Kamala", "hindi": "कमला", "sub": "kamala fruit powder", "color": "#d4682a"},
+    {"name": "Wisdom Orange", "hindi": "पलाश", "sub": "palash flowers", "color": "#e08a2a"},
+    {"name": "Candy Orange Deep", "sub": "annatto seeds", "color": "#f57818"},
+    {"name": "Safflower", "hindi": "कुसुम", "sub": "kusum petals", "color": "#e06a3a"}
+  ]},
+  {"type": "fact", "num": "02", "title": "Made for silk", "body": "Kamala has long dyed silk a bright orange to golden yellow.", "hindi": "रेशम", "color": "#c9762a"},
+  {"type": "steps", "title": "From fruit to powder", "hindi": "विधि", "steps": ["Gather the ripe fruits", "Rub off the red dust", "Sieve it clean", "Dye silk orange-gold"], "color": "#a4482a"},
+  {"type": "end", "line1": "Forest dust,", "line2": "silk gold.", "cta": "Comment SHADE for the shade card", "color": "#a4482a"}
+ ]
+}
