@@ -1886,5 +1886,84 @@
    "scale": 1.12,
    "density": 1.11
   }
+ },
+ "2026-12-31": {
+  "coarse_a": "rosette:10teardropnone|5spadeinnerdots",
+  "combo": "rosette:10teardropnone|5spadeinnerdots/booti:3ellipseFalse:rosette:8spadeveinring/mirror/kangura/gulabi",
+  "sig": "af2d03d9129c",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 10,
+       "shape": "teardrop",
+       "r0": 0.123,
+       "r1": 0.46,
+       "w": 0.099,
+       "off": 0.0,
+       "hole": "none"
+      },
+      {
+       "n": 5,
+       "shape": "spade",
+       "r0": 0.152,
+       "r1": 0.313,
+       "w": 0.085,
+       "off": 0.0,
+       "hole": "inner"
+      }
+     ],
+     "centre": "dots",
+     "dots": 8
+    },
+    "B": {
+     "family": "booti",
+     "pairs": 3,
+     "leaf": "ellipse",
+     "angle": 55.5,
+     "sway": -0.033,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 8,
+        "shape": "spade",
+        "r0": 0.191,
+        "r1": 0.46,
+        "w": 0.107,
+        "off": 0.5,
+        "hole": "vein"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     },
+     "buds": false
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 6,
+       "shape": "heart",
+       "r0": 0.218,
+       "r1": 0.46,
+       "w": 0.095,
+       "off": 0.5,
+       "hole": "inner"
+      }
+     ],
+     "centre": "ring",
+     "dots": 0
+    }
+   },
+   "layout": "mirror",
+   "border": "kangura",
+   "paper": "gulabi",
+   "scale": 1.18,
+   "density": 1.0
+  }
  }
 }

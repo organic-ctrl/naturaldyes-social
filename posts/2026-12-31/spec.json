@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-31",
+ "seed": 3131,
+ "slides": [
+  {"type": "craft", "name": "Akhrot", "hindi": "अखरोट", "place": "Walnut hull · Juglans regia", "body": "The green skin around a walnut hides a deep brown. Ask anyone who has peeled one by hand.", "color": "#efe3cc", "ground": "#5e3f2a", "style": "dabu"},
+  {"type": "fact", "num": "01", "title": "Look past the nut", "body": "The colour isn't in the nut or the shell. It sits in the soft green hull that wraps them.", "hindi": "छिलका", "color": "#6b4a2b"},
+  {"type": "swatches", "title": "Our browns, side by side", "items": [
+    {"name": "Crafty Brown", "hindi": "अखरोट", "sub": "walnut skin", "color": "#6b4a2b"},
+    {"name": "Michigan Brown", "hindi": "कत्था", "sub": "black catechu", "color": "#be775a"},
+    {"name": "Nut Brown", "hindi": "सुपारी", "sub": "areca nut · from waste", "color": "#965555"},
+    {"name": "Bark Brown", "hindi": "अर्जुन", "sub": "arjuna tree", "color": "#b69472"},
+    {"name": "Garnet Brown", "hindi": "बबूल", "sub": "acacia bark · from waste", "color": "#ac856c"}
+  ]},
+  {"type": "quote", "hindi": "हाथ भी भूरे, कपड़ा भी भूरा", "english": "Brown hands. Brown cloth.", "color": "#5e3f2a"},
+  {"type": "fact", "num": "02", "title": "No mordant needed", "body": "Walnut hulls are rich in tannin, so the colour holds on the fibre even without a mordant.", "hindi": "बिना फिटकरी", "color": "#7a5236"},
+  {"type": "steps", "title": "From hull to brown", "hindi": "विधि", "steps": ["Collect the green hulls", "Soak, then simmer", "Dip the cloth", "Add iron for a darker brown"], "color": "#4a3222"},
+  {"type": "craft", "name": "Kashmir", "hindi": "कश्मीर", "place": "Walnut country · India", "body": "Most of India's walnuts grow in Jammu & Kashmir.", "color": "#efe3cc", "ground": "#3e5a3a", "style": "bagru"},
+  {"type": "fact", "num": "03", "title": "Ink as well as dye", "body": "Walnut ink has been used for writing and drawing for centuries.", "hindi": "स्याही", "color": "#6b4a2b"},
+  {"type": "quote", "hindi": "नया साल, मिट्टी के रंग", "english": "A new year, in earth colours.", "color": "#8a5a3a"},
+  {"type": "end", "line1": "Walnut skin,", "line2": "warm brown.", "cta": "Comment SAMPLE and we'll DM you", "color": "#5e3f2a"}
+ ]
+}
