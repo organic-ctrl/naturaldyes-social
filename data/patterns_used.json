@@ -1965,5 +1965,67 @@
    "scale": 1.18,
    "density": 1.0
   }
+ },
+ "2027-01-01": {
+  "coarse_a": "booti:1teardropFalse:rosette:8teardropveindot",
+  "combo": "booti:1teardropFalse:rosette:8teardropveindot/geometric:nested123/halfdrop/scallop/sage",
+  "sig": "70ee8956e843",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "booti",
+     "pairs": 1,
+     "leaf": "teardrop",
+     "angle": 35.5,
+     "sway": -0.045,
+     "flower": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 8,
+        "shape": "teardrop",
+        "r0": 0.199,
+        "r1": 0.46,
+        "w": 0.099,
+        "off": 0.5,
+        "hole": "vein"
+       }
+      ],
+      "centre": "dot",
+      "dots": 0
+     },
+     "buds": false
+    },
+    "B": {
+     "family": "geometric",
+     "kind": "nested",
+     "n": 12,
+     "inner": 0.5,
+     "rings": 3,
+     "spokes": 16
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 5,
+       "shape": "round",
+       "r0": 0.137,
+       "r1": 0.46,
+       "w": 0.059,
+       "off": 0.0,
+       "hole": "inner"
+      }
+     ],
+     "centre": "dots",
+     "dots": 0
+    }
+   },
+   "layout": "halfdrop",
+   "border": "scallop",
+   "paper": "sage",
+   "scale": 0.95,
+   "density": 1.06
+  }
  }
 }

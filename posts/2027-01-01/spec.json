@@ -1,0 +1,17 @@
+{
+ "date": "2027-01-01",
+ "seed": 101,
+ "slides": [
+  {"type": "cover", "kicker": "रंग कहानी · Rang Kahani", "hindi": "लाल चंदन", "title": "Barn Red", "sub": "Red sandalwood · Pterocarpus santalinus", "color": "#8b2e2a"},
+  {"type": "fact", "num": "01", "title": "Not the fragrant sandalwood", "body": "Red sandalwood has almost no scent. Its treasure is the deep red heartwood inside the trunk.", "hindi": "रक्त चंदन", "color": "#8b2e2a"},
+  {"type": "craft", "name": "Tilak", "hindi": "तिलक", "place": "Red sandalwood paste", "body": "Rubbed on stone with a little water, lal chandan has long marked foreheads red.", "color": "#efe3cc", "ground": "#7a2622", "style": "dabu"},
+  {"type": "swatches", "title": "Warm shades for a new year", "items": [
+    {"name": "Barn Red", "hindi": "लाल चंदन", "sub": "red sandalwood", "color": "#8b2e2a"},
+    {"name": "Turkey Red RT", "hindi": "मजीठ", "sub": "madder root", "color": "#e42d30"},
+    {"name": "Jaipur Pink", "sub": "sappan wood", "color": "#ce697c"},
+    {"name": "Wine Red 3001", "hindi": "लाख", "sub": "lac · from waste", "color": "#c11172"},
+    {"name": "Nut Brown", "hindi": "सुपारी", "sub": "areca nut · from waste", "color": "#965555"}
+  ]},
+  {"type": "end", "line1": "A red start", "line2": "to 2027.", "cta": "DM us for samples", "color": "#8b2e2a"}
+ ]
+}
