@@ -1,0 +1,18 @@
+{
+ "date": "2027-01-02",
+ "seed": 211,
+ "slides": [
+  {"type": "ask", "hindi": "जामुन से रंग?", "text": "Can the jamun tree dye cloth?", "color": "#5b3f5e"},
+  {"type": "fact", "num": "01", "title": "Meet Silver Oak: jamun", "body": "Our Silver Oak natural dye comes from jamun, the black plum tree (Syzygium cumini).", "hindi": "जामुन", "color": "#5b3f5e"},
+  {"type": "quote", "hindi": "रंग पेड़ से, कपड़े तक", "english": "Colour from the tree, to the cloth.", "color": "#6b4a2b"},
+  {"type": "fact", "num": "02", "title": "A tree full of tannin", "body": "Like arjuna and myrobalan, jamun is rich in tannins, which help natural colour hold on cloth.", "color": "#868885"},
+  {"type": "craft", "name": "Iron", "hindi": "हीरा कसीस", "place": "Ferrous Sulphate · our mordant", "body": "Tannin meets iron and turns toward grey and black: the old trick behind Bagru's black.", "color": "#efe3cc", "ground": "#3f3a3c", "style": "bagru"},
+  {"type": "swatches", "title": "Tree colours in our range", "items": [
+    {"name": "Cedar Grey", "hindi": "हरड़", "sub": "myrobalan fruit", "color": "#868885"},
+    {"name": "Bark Brown", "hindi": "अर्जुन", "sub": "arjuna", "color": "#b69472"},
+    {"name": "Garnet Brown", "hindi": "बबूल", "sub": "acacia bark · from waste", "color": "#ac856c"},
+    {"name": "Michigan Brown", "hindi": "कत्था", "sub": "black catechu", "color": "#be775a"}
+  ]},
+  {"type": "end", "line1": "Colour that grows", "line2": "on trees.", "cta": "Comment SHADE for the shade card", "color": "#5b3f5e"}
+ ]
+}

@@ -2027,5 +2027,69 @@
    "scale": 0.95,
    "density": 1.06
   }
+ },
+ "2027-01-02": {
+  "coarse_a": "geometric:nested103",
+  "combo": "geometric:nested103/keri:stripesTrue/alternate/dots/kraft",
+  "sig": "40fd6db75129",
+  "theme": {
+   "motifs": {
+    "A": {
+     "family": "geometric",
+     "kind": "nested",
+     "n": 10,
+     "inner": 0.47,
+     "rings": 3,
+     "spokes": 8
+    },
+    "B": {
+     "family": "keri",
+     "tip": [
+      0.794,
+      0.092
+     ],
+     "r": 0.24,
+     "fill": "stripes",
+     "pair": true,
+     "inner": {
+      "family": "rosette",
+      "rings": [
+       {
+        "n": 6,
+        "shape": "teardrop",
+        "r0": 0.187,
+        "r1": 0.46,
+        "w": 0.051,
+        "off": 0.0,
+        "hole": "none"
+       }
+      ],
+      "centre": "ring",
+      "dots": 0
+     }
+    },
+    "C": {
+     "family": "rosette",
+     "rings": [
+      {
+       "n": 8,
+       "shape": "heart",
+       "r0": 0.223,
+       "r1": 0.46,
+       "w": 0.107,
+       "off": 0.5,
+       "hole": "vein"
+      }
+     ],
+     "centre": "star",
+     "dots": 0
+    }
+   },
+   "layout": "alternate",
+   "border": "dots",
+   "paper": "kraft",
+   "scale": 1.16,
+   "density": 1.17
+  }
  }
 }
